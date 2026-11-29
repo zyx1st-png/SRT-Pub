@@ -7,8 +7,8 @@ epistemic_layer: os
 claim_mode: navigation
 canonical: false
 generated: 2026-11-29
-source_commit: cfb7e85f7
-source_branch: docs/original-mission-direction-calibration-20261128
+source_commit: e20929151
+source_branch: chore/bundles-post-1177-squash-refresh
 source_dirty: false
 inputs_digest: 863025dfd39b437d
 ---
@@ -27,8 +27,8 @@ inputs_digest: 863025dfd39b437d
 | 项 | 值 |
 |---|---|
 | 生成日期 | 2026-11-29 |
-| 来源 commit | `cfb7e85f7` |
-| 来源分支 | `docs/original-mission-direction-calibration-20261128` |
+| 来源 commit | `e20929151` |
+| 来源分支 | `chore/bundles-post-1177-squash-refresh` |
 | 生成时来源工作树有改动 | 否 |
 | 包含文件数 | 1 |
 

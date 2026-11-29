@@ -7,8 +7,8 @@ epistemic_layer: os
 claim_mode: navigation
 canonical: false
 generated: 2026-11-29
-source_commit: cfb7e85f7
-source_branch: docs/original-mission-direction-calibration-20261128
+source_commit: e20929151
+source_branch: chore/bundles-post-1177-squash-refresh
 source_dirty: false
 inputs_digest: 863025dfd39b437d
 ---
@@ -27,8 +27,8 @@ inputs_digest: 863025dfd39b437d
 | 项 | 值 |
 |---|---|
 | 生成日期 | 2026-11-29 |
-| 来源 commit | `cfb7e85f7` |
-| 来源分支 | `docs/original-mission-direction-calibration-20261128` |
+| 来源 commit | `e20929151` |
+| 来源分支 | `chore/bundles-post-1177-squash-refresh` |
 | 生成时来源工作树有改动 | 否 |
 | 包含文件数 | 6 |
 
@@ -46,7 +46,7 @@ inputs_digest: 863025dfd39b437d
 | 1 | `Neuroscience/SRT_Neuroscience_Claim_Status.md` | 2026-11-27 |
 | 2 | `Neuroscience/SRT_Neuroscience_Reconstruction_Framework.md` | 2026-11-27 |
 | 3 | `Neuroscience/NEUROSCIENCE_COMPACT_REGISTRY.md` | 2026-11-27 |
-| 4 | `Neuroscience/README.md` | 2026-11-28 |
+| 4 | `Neuroscience/README.md` | 2026-11-29 |
 | 5 | `Neuroscience/SRT_Neural_Mechanisms_CompactCore.md` | 2026-11-27 |
 | 6 | `Neuroscience/SRT_Consciousness_Mechanisms_CompactCore.md` | 2026-11-27 |
 
@@ -1324,7 +1324,7 @@ Without altering the preserved Phase 8A / 9 / 9.5 adverse-result ledger or relea
 | epistemic_layer | - |
 | layer | - |
 | canonical(字段) | - |
-| last_commit | 2026-11-28 |
+| last_commit | 2026-11-29 |
 
 **权威判读**：**非定义源**——可作检索与支持上下文，不得用于确定术语定义。
 
