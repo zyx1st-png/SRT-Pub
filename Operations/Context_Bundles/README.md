@@ -6,11 +6,11 @@ layer: meta
 epistemic_layer: os
 claim_mode: navigation
 canonical: false
-generated: 2026-11-28
-source_commit: 9bedc564b
+generated: 2026-11-29
+source_commit: cfb7e85f7
 source_branch: docs/original-mission-direction-calibration-20261128
 source_dirty: false
-inputs_digest: affaa6050433b8c8
+inputs_digest: 863025dfd39b437d
 ---
 
 # SRT 上下文包
@@ -23,7 +23,7 @@ ChatGPT Project 或任何单次对话。**目录内所有文件都是生成物�
 
 | 文件 | 内容 | 来源文件数 | 字符数 | ≈token |
 |---|---|---:|---:|---:|
-| `SRT_CONTEXT_BUNDLE_SPINE.md` | 骨架 spine | 15 | 353,146 | ~131,399 |
+| `SRT_CONTEXT_BUNDLE_SPINE.md` | 骨架 spine | 15 | 353,298 | ~131,443 |
 | `SRT_CONTEXT_BUNDLE_FORMAL.md` | 形式方程 FORMAL | 1 | 78,021 | ~36,258 |
 | `SRT_CONTEXT_BUNDLE_COMPACTCORE.md` | CompactCore 全集 | 19 | 222,251 | ~117,827 |
 | `SRT_CONTEXT_BUNDLE_DOMAIN_AI.md` | 领域 AI | 6 | 77,794 | ~43,128 |
@@ -50,7 +50,7 @@ ChatGPT Project 或任何单次对话。**目录内所有文件都是生成物�
 
 | 路线 | 装载 | 合计 ≈token | 余量 | 用途 |
 |---|---|---:|---:|---|
-| 骨架路线（裁定定义时用） | `SPINE` | 131,399 | 68,601 | 需要确定 SRT 术语、生成主轴、One Formation、P0/P1 核心公理与符号含义时，只装这一个；Core_22 方程索引与按需桥接指针见 §0.5。 |
+| 骨架路线（裁定定义时用） | `SPINE` | 131,443 | 68,557 | 需要确定 SRT 术语、生成主轴、One Formation、P0/P1 核心公理与符号含义时，只装这一个；Core_22 方程索引与按需桥接指针见 §0.5。 |
 | 形式方程路线（查阅主方程时用） | `FORMAL` | 36,258 | 163,742 | 需要查阅 Core_22 主动力学/热力学/桥接方程正文时使用；不含完整定义骨架，定义裁定须切回 SPINE。 |
 | 轻量跨域 | `COMPACTCORE` | 117,827 | 82,173 | 只需领域主线、不需裁定定义时用。 |
 | 单域（体量最大者：Philosophy） | `DOMAIN_PHILOSOPHY` | 51,989 | 148,011 | 单领域问答；领域包自带 claim-status 护栏与导航。 |
@@ -60,19 +60,19 @@ ChatGPT Project 或任何单次对话。**目录内所有文件都是生成物�
 
 | 组合 | 合计 ≈token | 为什么禁止 |
 |---|---:|---|
-| SPINE + COMPACTCORE | **249,226** | 旧版曾把它推荐为跨域方案；两包合计已**超出**整个窗口，装不下。 |
+| SPINE + COMPACTCORE | **249,270** | 旧版曾把它推荐为跨域方案；两包合计已**超出**整个窗口，装不下。 |
 
 ### `SPINE` + `FORMAL` / 各领域包（逐个列出，均不推荐叠加）
 
 | 组合 | 合计 ≈token | 是否在预算内 |
 |---|---:|:---:|
-| `SPINE` + `FORMAL` | 167,657 | **超预算** |
-| `SPINE` + `DOMAIN_AI` | 174,527 | **超预算** |
-| `SPINE` + `DOMAIN_PHYSICS` | 186,492 | **超预算** |
-| `SPINE` + `DOMAIN_PHILOSOPHY` | 183,388 | **超预算** |
-| `SPINE` + `DOMAIN_NEUROSCIENCE` | 183,154 | **超预算** |
-| `SPINE` + `DOMAIN_SPIRITUALITY` | 157,374 | **超预算** |
-| `SPINE` + `DOMAIN_CORE` | 142,603 | 在预算内（但仍不推荐，见下） |
+| `SPINE` + `FORMAL` | 167,701 | **超预算** |
+| `SPINE` + `DOMAIN_AI` | 174,571 | **超预算** |
+| `SPINE` + `DOMAIN_PHYSICS` | 186,536 | **超预算** |
+| `SPINE` + `DOMAIN_PHILOSOPHY` | 183,432 | **超预算** |
+| `SPINE` + `DOMAIN_NEUROSCIENCE` | 183,198 | **超预算** |
+| `SPINE` + `DOMAIN_SPIRITUALITY` | 157,418 | **超预算** |
+| `SPINE` + `DOMAIN_CORE` | 142,647 | 在预算内（但仍不推荐，见下） |
 
 **各路线在默认整包意义下互斥。** `SPINE` 路线用于裁定定义（已内置 `Core_Law/SRT_One_Formation.md`、`Governance/SRT_CLAIM_MODE_AUDIT.md` 全文、`_SRT_CROSS_DOMAIN_MATRIX.md` 及 `§0.5` 方程/按需桥接索引）；`FORMAL` 路线用于查阅 `Core/SRT_Core_22_Equations.md` 主方程正文；`COMPACTCORE` / `DOMAIN_*` 路线用于轻量跨域或单领域问答；`Core/SRT_Core_21c_Bridge_Hypotheses.md` 走按需桥接层（直接读仓库原文件）。
 
