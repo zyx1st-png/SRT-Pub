@@ -1,0 +1,75 @@
+---
+id: SRT-DC-PRIMORDIAL-DIALOGUE-DIRECTION-20261130
+type: source_intuition
+status: active
+date: 2026-11-30
+updated: 2026-11-30
+layer: source_intuition
+epistemic_layer: author
+claim_mode: author_source
+canonical: false
+ai_do_not_use_for_definition: true
+research_mode: U
+root_question: How should the D-C primordial dialogue series preserve, excavate, and openly deepen the author's original SRT intuitions without premature convergence, canonical overreach, or heavy governance?
+comparative_claim: none
+named_comparator: none
+n_mode_triggered: false
+dependency:
+  - 01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND1_2026-11-28.md
+  - 01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND2_2026-11-29.md
+  - 01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND3_2026-11-29.md
+  - 01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND4_2026-11-30.md
+  - Operations/Proposals/SRT_ROUND3_MISSION_CALIBRATION_ENDOGENOUS_ROUTING_U5_MATH_AND_DC_2026-11-28.md
+  - Operations/Proposals/SRT_R5_RESEARCH_PROGRAM_PROPOSAL_2026-11-27.md
+tags: [DC, PrimordialDialogue, Direction, OpenExcavation, SourceIntuition, AuthorTrace]
+---
+
+# `D-C` 原初理论对话系列：工作定位与开放挖掘方向（2026-11-30）
+
+> **轻量工作定向说明（非新治理层、非 canonical 定义源）**：本文件供后续会话快速读取，明确 `D-C` 原初理论对话及后续系列对话的定位、挖掘方式、存真口径与外流路径。本文件不改变 `STATUS.md`（`CURRENT NEXT = R5-01A`）、不触碰任何 canonical 文件、不新增繁重治理体系、不解除任何既有 `HOLD`。
+
+---
+
+## 一、系列定位
+
+1. **保留式挖掘与开放性深化**：当前 `D-C` 原初理论对话及后续系列对话，明确定位为 **SRT 作者原始直觉的保留式挖掘与开放性深化**，而非理论收敛、canonical 重构或 `R5` 的前置研究任务。
+2. **R4 与历史资产是参考而非框架限制**：以 `R4` 理论和历史思想资产（含早期 `01_Source_Intuition/` 笔记与《从存在到秩序》`Drafts_26Q/` 书稿）作为理解作者的参考，而不是限制作者思想的框架。允许作者原始直觉超出现有 SRT 理论、与现有理论发生冲突，乃至在未来改变其基础。
+
+---
+
+## 二、对话与挖掘方式
+
+3. **多向开放挖掘，不追单轮闭环**：持续采用以下四种方式挖掘作者尚未充分表达的思想：
+   - **纵向深入**：沿关键直觉向下追问更底层的发生方式与张力；
+   - **跨尺度横向展开**：把同一问题带入物理、生物、认知、社会、AI 等不同尺度与现实情境；
+   - **反常现象激发**：用具体科学事实、历史/现实反常案例与强反例激发原始直觉（而非把科学文献只留在 PR 评审环节）；
+   - **历史直觉重新关联**：按需调回作者更早期笔记与书稿片段，让不同时期的原始直觉重新碰撞。
+   - **避免隐性收敛惯性**：不过早将作者直觉归约为成熟科学概念，不预设其最终理论形态，**不以每轮形成统一机制或确定结论为目标**；尽量减少诱导性“二选一”短答框定，多给作者用自己语言自由展开的空间。
+
+---
+
+## 三、存真口径与张力保留
+
+4. **四层严格分离 + 标注引导权重**：
+   - 完整保留作者逐字原话及当轮完整原始问句（不擅自修改原始字面或语音输入，校正另行注记）；
+   - 严格区分四层：① **作者主动表达**（自主抛出的概念、比喻、立场或主动纠偏）；② **AI 引导框架下的回答**（如对 AI 二选一/追问切口的短答确认，如“前者”“后者”）；③ **最小不越界释义（`A0-P`）**；④ **AI 独立推演、科学对照与批判性研究（`M`）**；
+   - **显性保留模糊性、矛盾、未完成表达与多种可能解释**，不为了行文顺滑而替作者提前抹平张力。
+5. **阶段性关联梳理（不强制合并）**：每隔数轮（如 3–4 轮）按需做一次跨轮次及历史笔记之间的思想关联与张力地图，但不强制合并、不提前消解张力、不反复修改或覆盖已合并的历史原始记录。
+
+---
+
+## 四、AI 独立研究回喂与成果流向
+
+6. **双向激发**：AI（含多模型独立对照）可独立开展科学对照、机制推演、数学探索与批判性研究，并将真正有价值的发现、硬反例与反常现象反向反馈给作者，以进一步激发原始直觉。
+7. **按需外流与执行边界**：成熟、跨轮反复显现的直觉与机制候选，按需流向 `R5`、核心理论讨论、领域研究和《从存在到秩序》书稿；保持现有 `R5-01A` 执行主线不变，不新增繁重治理体系，不急于启动新的 canonical 重构。
+
+---
+
+## 五、已沉淀的 `D-C` 系列逐字作者源记录
+
+| 轮次 | 文件 | 合并状态 | 核心触及主题（非最终定论） |
+|---|---|---|---|
+| Round 1 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND1_2026-11-28.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND1_2026-11-28.md) | 已合并（`#1178`） | 物理与心理双抽取、阳面/阴面、具身位置胶水、委托代理、感觉—认知—实现、死亡与脚手架 |
+| Round 2 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND2_2026-11-29.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND2_2026-11-29.md) | 已合并（`#1179`） | 边界作为被委托代理、基础选择能力强化与内部再配置、接受混沌选择秩序 |
+| Round 3 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND3_2026-11-29.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND3_2026-11-29.md) | 已合并（`#1181`） | 垂直分化（固定选择 vs. 保留潜能）、统一原初方向性、跨出局部势阱的双轨入口、类离子通道耗能支撑、选择作为生成的活水 |
+| Round 4 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND4_2026-11-30.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND4_2026-11-30.md) | 本 PR 沉淀 | 存在和秩序一体、U 型状态维持与机会成本调节、新差异压力与结构自生新差异、阴阳势差、细胞去极化与非降耗目标、确保生成性的最优解与指向神性的方向性吸引子 |
