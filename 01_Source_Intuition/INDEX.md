@@ -59,6 +59,18 @@ This index points to existing files that carry SRT's source-level force. It does
 | [`Conversations/2026-07-25_具身位_d_q_o_收尾审计.md`](Conversations/2026-07-25_具身位_d_q_o_收尾审计.md) | 上两份材料补做的 `_SRT_CHOICEMAP_TRACE_WORKFLOW.md §9` 收尾管线：符号撞车检查（九个候选记号中三个重命名了既有对象、三个违反记号或命名空间约定、一个有撞车风险——`ρ`/`Ω`/`τ_self`/`g` 均已被 canonical 占用，`w_i`、`D_stake`、`d_canonical` 各被重新发明一次）、canonical 碰撞三分类、四条**候选增量**（d/q 解耦、客体性≠客观性、内外边界共生成、构成深度可逆下降——均为待审计分叉，非已确认增量）、三条触雷（`q` 与 canonical `d` 有实质语义重叠及 refit-budget 风险，**是否正交未决**；`o` 作为**封闭单标量**与 OPEN_TENSIONS §9 冲突、弱操作化形式未决；`d` 取宽度与 `Def-d-canonical` 冲突）、张力表与路由建议。**全部路由为候选，无一落地。** |
 | [`Conversations/2026-08-05_SRT_显著性侧抑制与核心直觉思想谱系_对话材料.md`](Conversations/2026-08-05_SRT_显著性侧抑制与核心直觉思想谱系_对话材料.md) | 回溯性重建作者早期对显著性、侧抑制、归一化、网络切换与吸引子动力学的关注，如何可能构成 SRT 的前理论母体；严格区分作者确认的个人史、助手重建的思想因果链、神经 bridge 与本体论论证。提出 SI-SL-01…09 候选命题，区分 salience / `d`、prediction error / `Ψ_f`、confidence / `T_dir`，并保留“神经实现不能证明选择本体论优先性”的硬边界。 |
 
+## D-C Primordial Dialogue Series (原初理论对话与开放挖掘，非定义源)
+
+> 定位为作者原始直觉的保留式挖掘与开放深化资产，不替代 canonical 定义源，不改变 `CURRENT NEXT = R5-01A`。详见轻量工作方向说明。
+
+| File | What it holds |
+|---|---|
+| [`SRT_DC_PRIMORDIAL_DIALOGUE_DIRECTION_2026-11-30.md`](SRT_DC_PRIMORDIAL_DIALOGUE_DIRECTION_2026-11-30.md) | `D-C` 系列原初对话轻量工作定向（保留式挖掘定位、四向开放挖掘、双维引导权重与张力保留口径、按需外流边界及各轮索引）。 |
+| [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND1_2026-11-28.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND1_2026-11-28.md) | Round 1 逐字作者源记录（`A0-Q1..Q24`）：物理与心理双抽取、阳面/阴面、具身位置胶水、委托代理、感觉—认知—实现、死亡与脚手架。 |
+| [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND2_2026-11-29.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND2_2026-11-29.md) | Round 2 逐字作者源记录（`A0-R2-Q1..Q12`）：边界作为被委托代理、基础选择强化与内部再配置、接受混沌选择秩序。 |
+| [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND3_2026-11-29.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND3_2026-11-29.md) | Round 3 逐字作者源记录（`A0-R3-Q1..Q15`）：垂直分化（固定选择 vs. 保留潜能）、统一原初方向性、双轨跨势阱入口、类离子通道耗能支撑、选择作为生成的活水。 |
+| [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND4_2026-11-30.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND4_2026-11-30.md) | Round 4 逐字作者源记录（`A0-R4-Q1..Q12`）：存在和秩序一体、U 型状态维持与机会成本调节、新差异压力、阴阳势差、非降耗目标与指向神性的方向性吸引子。 |
+
 ## How To Use This Index
 
 - Use this layer when you need the theory's founding reversal, philosophical force, or non-bureaucratic entrance.
