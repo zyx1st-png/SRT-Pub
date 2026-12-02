@@ -45,7 +45,7 @@ updated: 2026-08-12
 
 > `Operations/Proposals/SRT_CONSISTENCY_DECISION_PACKET_2026-08-11.md` Gate A 已由 EX-A 销账：manifest actuality、anchoring persistence 与 stable ISP 分层，旧 `E = 1-H(L_1)/H(L_0)` 仅在 21C B14 保留为历史启发式。量化 anchoring readout 不再构成 canonical 待办；只有具名 P3 测量工作线同时给出相对域、分割／sigma-algebra、概率测度、有限性条件与事件／时间窗时，才可复活为模型级候选。Gate B 后由 B-A 关闭，Gate C 后由 C-A 关闭。
 
-> 位置无关、宇宙尺度、带语义／评价内容的 `global optimum` 已由 C-A 停驻，不是当前 canonical 待办。只有作者明确重开 C-B，且同一工作线补齐承载对象、跨主体／尺度／时间的聚合或偏序、闭包边界、可支付／可协调／不外包／可再选择冲突规则、存在性／唯一性、有限算子的 epistemic bridge 与失败条件时，才可复活为 L₁+ 作者级承诺；技术性 model-global optimum 不受此停驻影响。CΨ 的 `Ψ_f→0` 价态是独立开放作者门，不以此条替代。
+> 位置无关、宇宙尺度、带语义／评价内容的 `global optimum` 已由 C-A 停驻，不是当前 canonical 待办。只有作者明确重开 C-B，且同一工作线补齐承载对象、跨主体／尺度／时间的聚合或偏序、闭包边界、可支付／可协调／不外包／可再选择冲突规则、存在性／唯一性、有限算子的 epistemic bridge 与失败条件时，才可复活为 L₁+ 作者级承诺；技术性 model-global optimum 不受此停驻影响。CΨ 的绝对 `Ψ_f→0` 价态冲突已由 2026-11-27 作者 Option 1 完成概念分界；五项独立机制与技术缺口仍 OPEN，见 [Core/SRT_OPEN_TENSIONS.md §18](Core/SRT_OPEN_TENSIONS.md#18-cψ--absolute-psi_f-to-0-valence-conflict-conceptual-conflict-resolved-via-author-option-1-2026-11-27-five-mechanistic--technical-gaps-open)（以章节标题为准）。这不改变 C-A 停驻或 T3-01 C/E 的开放问题。
 
 > C-A 同步停驻的具名旧载体包括 `Core_Law/SRT_Reference_Axioms.md A12` 的“同一原初全局算子分化”、`Core_Law/SRT_Reference_Ontology.md O14 / Hyp-O8 / O15` 的全局算子与 L₀ 真善美最优流形、`Core_Law/SRT_Reference_Dynamics.md §8.4` 的 $B_{L_0}$ 至福牵引项，以及 `Core_Law/SRT_Reference_Scaling.md Def-Scale-TEL-1` 把评价性 $d_{pull}$ 加进 canonical `d` 的旧式。它们共享上一条 C-B 复活门；不得以历史编号、glossary 旧别名或 split 镜像绕过。
 

@@ -39,7 +39,9 @@ Constitution / ontology reconstruction 继续强调：不要把“治理减负�
 - 与当前书稿、canonical 锚点或 Material Log 冲突时，治理旧文降为历史记录；
 - 治理文件可以限制 AI/流程如何解释作者裁决，但不得自己生成新的 SRT ontology 定义。
 
-## Current Programme Control — 2026-09-05
+## 2026-09 programme provenance and applicable governance
+
+唯一当前执行状态见 [STATUS.md §Fast Status](../STATUS.md#fast-status)。以下保留 2026-09 阶段的治理来源和仍有效的规则，不将旧 programme 重设为当前任务。
 
 ### 2026-09-08 SRT-led collaboration update
 
@@ -47,12 +49,12 @@ Constitution / ontology reconstruction 继续强调：不要把“治理减负�
 
 ### GOV-CONST01 base + Author-Reentry Amendment
 
-当前 programme 由两层构成：
+2026-09 作者重入 programme 的治理来源由两层构成：
 
 1. `SRT_GOV_CONSTITUTION_DOMAIN_RECONSTRUCTION_2026-08-29.md` — base protocol；
 2. `SRT_GOV_AUTHOR_REENTRY_ONTOLOGY_RECONSTRUCTION_AMENDMENT_2026-09-05.md` — 作者触发的 scope / pace / sequencing amendment。
 
-最新 author source：
+该阶段 author source：
 
 - `../01_Source_Intuition/SRT_AUTHOR_REENTRY_CORRECTION_2026-09-05.md`
 
@@ -147,7 +149,7 @@ repository owner consistency
 
 `Governance_Anti_Blocking_Gate.md` 继续定义 PR-local、base-main 与完整仓库三范围检查、失败归因、baseline 单调性和 main-health incident 模式。
 
-`_SRT_EXECUTION_PLAN.md` 继续作为 legacy compatibility bridge；当前 programme 以 2026-09-05 amendment 修正后的 Constitution/domain route 为准。
+`_SRT_EXECUTION_PLAN.md` 继续作为 legacy compatibility bridge；2026-09-05 amendment 修正后的 Constitution/domain route 是历史专项路线，仍有效的治理规则按各自 owner 适用；当前 programme 唯一入口为 [STATUS.md §Fast Status](../STATUS.md#fast-status)。
 
 ### Tooling Baselines
 
@@ -173,7 +175,7 @@ Baselines record known debt. They are not quality scores and must not grow in or
 - local Case B / NO-GO generalized into a whole-SRT ontology verdict;
 - a third deep well opened merely because the previous queue says it is next.
 
-### Current author-reentry discipline
+### Author-reentry discipline — applicable when the task enters scope
 
 Before ontology closure or a new SRT increment claim:
 

@@ -46,9 +46,9 @@ raw session / dialogue compilation / residual archives 已下沉到：
 - 作者原话：`../01_Source_Intuition/SRT_AUTHOR_SRT_LED_COLLABORATION_DIRECTION_2026-09-08.md`
 - 实施与验收：`Proposals/SRT_HUMAN_AI_COLLABORATION_EXECUTION_PLAN_2026-09-08.md`
 
-## Current Research Programme — 2026-09-05, collaboration updated 2026-09-08
+## Historical programme / reusable reconstruction route — 2026-09-05, collaboration updated 2026-09-08
 
-当前第一优先工作线是 **SRT Author Re-entry + Ontology Reconstruction**，Constitution v1 与 Domain Reconstruction Layer 保留，但重新定位：
+当前唯一执行入口是 [STATUS.md §Fast Status](../STATUS.md#fast-status)，不在本页另设优先工作线。以下记录 2026-09 阶段的 **SRT Author Re-entry + Ontology Reconstruction** 与可复用的专项路线。R1–R4 已收口；旧阶段执行顺序不自动重启，仍有效的作者裁决、协作规则和冻结边界按各自 owner 执行。Constitution v1 与 Domain Reconstruction Layer 的当时定位如下：
 
 1. `../01_Source_Intuition/SRT_AUTHOR_REENTRY_CORRECTION_2026-09-05.md` — 最新作者纠偏：节奏过快；bearer 不是全部 ontology。
 2. `../Governance/SRT_GOV_AUTHOR_REENTRY_ONTOLOGY_RECONSTRUCTION_AMENDMENT_2026-09-05.md` — 当前 scope / pace / sequencing 控制。
@@ -60,7 +60,7 @@ raw session / dialogue compilation / residual archives 已下沉到：
 8. `Proposals/SRT_CONSTITUTION_SOURCE_RECOVERY_MAP_2026-08-29.md` — source-intuition recovery route。
 9. `../01_Source_Intuition/SRT_CONSTITUTION_IDENTITY_AUTHOR_TRACE_2026-08-29.md` — earlier author identity/method trace；非 canonical。
 
-当前核心工作纪律：
+该阶段的专项工作纪律（按任务适用，不构成新的当前工作线）：
 
 ```text
 current author question / intuition
@@ -91,7 +91,7 @@ bearer problem
 != whole SRT ontology
 ```
 
-当前开放 ontology problem field 可包含 multiplicity / unity / Selection / manifestation / persistence / history-writeback / relation-constraint / bearer-position / future selectability / order-convergence / objectification 等问题，但这些不是新 primitive list、层级或已裁决关系。
+该阶段识别的开放 ontology problem field 可包含 multiplicity / unity / Selection / manifestation / persistence / history-writeback / relation-constraint / bearer-position / future selectability / order-convergence / objectification 等问题，但这些不是新 primitive list、层级或已裁决关系。
 
 ### Current deep-well hold
 
@@ -195,7 +195,7 @@ D-track = discriminating / empirical increment
 - `Physics P1 frontmatter normalization`
 - `Physics P2 interface work`
 
-当前安全工作优先级改为：
+2026-09 作者重入阶段的安全工作优先级记录如下（历史专项顺序，不再决定当前执行方向；当前任务只见 [STATUS.md §Fast Status](../STATUS.md#fast-status)，仍有效的规则按各自 owner 适用）：
 
 1. **author re-entry**：围绕开放 ontology 问题进行作者对话与 source recovery；
 2. **mature-neighbor adaptation**：多个强邻居、强反例、source-native problem framing；
