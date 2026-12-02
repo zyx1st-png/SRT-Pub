@@ -25,14 +25,20 @@ date: 2026-08-03
 2. `pr_local`：当前 PR 新增或修改的 Markdown 是否引入新违规；
 3. `merged_repository`：拟合并后的完整仓库是否通过 Governance Preflight。
 
+三范围之外，PR 另有独立的 **baseline monotonicity** 检查（`scripts/check_frontmatter_baseline_monotonic.py`），不是第四份仓库状态。具体由现行 `.github/workflows/governance-preflight.yml` 执行。原 [Anti_Blocking_Gate.md](Anti_Blocking_Gate.md) 保留为历史规则，旧平台设置建议不覆盖下文 v2 策略。
+
 最终摘要必须给出明确结论：
 
 ```text
 LOCAL CLEAN / MAIN HEALTHY / NORMAL MERGE
 PR_LOCAL / LOCAL DIRTY / DO NOT MERGE
+PR_LOCAL BASELINE DEBT EXPANSION / DO NOT MERGE
+LOCAL FRONTMATTER CLEAN; FULL REPOSITORY OR INFRA FAILURE / DO NOT MERGE
 BASE_MAIN BLOCKED / HOTFIX ONLY
 BASE_MAIN WAS BLOCKED; THIS PR REPAIRS IT / HOTFIX PATH
 ```
+
+PR-local 通过不代表完整仓库健康；base-main 失败也不自动归责于本 PR。现行 workflow 输出 step summary、diagnostics artifact 和 `governance-attribution.json`，其中分别记录 base_main_health、pr_local_frontmatter、baseline_monotonicity、merged_repository_preflight、failure_scope、merge_disposition 与 verdict；实际字段和值以 workflow 为准。
 
 ## Frontmatter responsibilities
 
@@ -102,7 +108,7 @@ canonical: false
 
 - 普通 PR 不得增加条目；
 - 清理 PR 可以减少条目；
-- 经作者明确批准的独立治理 PR，可使用 `governance-baseline-expansion-approved` 标签记录例外；
+- 经作者明确批准的独立治理 PR，可使用 `governance-baseline-expansion-approved` 标签记录例外；该标签只允许评审 baseline 改动，不豁免文档有效性或完整 preflight；
 - 禁止通过重新生成 baseline 把新违规转换为已知债务。
 
 ## Main-health incident
@@ -119,7 +125,7 @@ suggested_fix:
 merge_disposition: block | hotfix_only | advisory
 ```
 
-完整 preflight 恢复为绿色后，方可解除阻塞状态。
+hotfix 仍须 PR-local clean、不未经批准扩大 baseline、拟合并完整仓库 preflight 通过。完整 preflight 恢复为绿色后，方可解除阻塞状态。base 与拟合并状态都失败时继续阻塞普通合并。
 
 ## Repository settings
 

@@ -1,14 +1,16 @@
 ---
 id: SRT-GOV-ANTI-BLOCKING-GATE
 type: governance_protocol
-status: active
+status: archived
 layer: governance
 epistemic_layer: os
 claim_mode: governance
 canonical: false
 ---
 
-# Governance Anti-Blocking Gate
+# Governance Anti-Blocking Gate — historical version
+
+> 历史版本，保留原文以追溯规则演化；现行唯一运行入口为 [Governance_Anti_Blocking_Gate.md](Governance_Anti_Blocking_Gate.md)。后者的 v2 规则与现行 workflow 控制实际执行，旧版不另设合并要求。baseline 单调性、诊断与 hotfix 条件已在现行 owner 对照收口。
 
 ## Purpose
 
