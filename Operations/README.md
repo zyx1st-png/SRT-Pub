@@ -195,7 +195,7 @@ D-track = discriminating / empirical increment
 - `Physics P1 frontmatter normalization`
 - `Physics P2 interface work`
 
-当前安全工作优先级改为：
+2026-09 作者重入阶段的安全工作优先级记录如下（历史专项顺序，不再决定当前执行方向；当前任务只见 [STATUS.md §Fast Status](../STATUS.md#fast-status)，仍有效的规则按各自 owner 适用）：
 
 1. **author re-entry**：围绕开放 ontology 问题进行作者对话与 source recovery；
 2. **mature-neighbor adaptation**：多个强邻居、强反例、source-native problem framing；

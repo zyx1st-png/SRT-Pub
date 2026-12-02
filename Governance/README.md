@@ -149,7 +149,7 @@ repository owner consistency
 
 `Governance_Anti_Blocking_Gate.md` 继续定义 PR-local、base-main 与完整仓库三范围检查、失败归因、baseline 单调性和 main-health incident 模式。
 
-`_SRT_EXECUTION_PLAN.md` 继续作为 legacy compatibility bridge；当前 programme 以 2026-09-05 amendment 修正后的 Constitution/domain route 为准。
+`_SRT_EXECUTION_PLAN.md` 继续作为 legacy compatibility bridge；2026-09-05 amendment 修正后的 Constitution/domain route 是历史专项路线，仍有效的治理规则按各自 owner 适用；当前 programme 唯一入口为 [STATUS.md §Fast Status](../STATUS.md#fast-status)。
 
 ### Tooling Baselines
 
