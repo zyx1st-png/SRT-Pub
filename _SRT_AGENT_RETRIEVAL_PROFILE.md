@@ -10,7 +10,7 @@ canonical: false
 dependency: [SRT-AI-START, SRT-INDEX, SRT-CONTEXT-ROUTER, SRT-LONGFORM-SPLITS]
 ai_role: context_expansion_contract
 ai_priority: 2
-updated: 2026-10-15
+updated: 2026-12-02
 ---
 
 # SRT Agent Retrieval Profile
@@ -66,7 +66,7 @@ Implementation status: bounded re-entry mapping is routed through `_SRT_CONTEXT_
 ### 0.2 Same-target comparison / fresh-session subtraction guard
 
 For rival, novelty, no-gain, subtraction or publication-positioning tasks, apply
-the repository-wide rule owned by `AGENTS.md §Constitution / Ontology Dialogue Hard Guard`.
+the claim-scoped rule in `Governance/SRT_GOV_AUTHOR_REENTRY_ONTOLOGY_RECONSTRUCTION_AMENDMENT_2026-09-05.md §4.2` and GOV-SUB01.
 
 Before drawing a replacement conclusion, state the exact explanatory target in
 ordinary language. Keep distinctions such as these explicit when relevant:
@@ -87,7 +87,7 @@ primitive subtraction.
 Source/provenance:
 `01_Source_Intuition/SRT_CROSS_LEVEL_SELECTION_FRESH_SESSION_GUARD_SOURCE_TRACE_2026-10-01.md`.
 
-For the active cognition programme, also retrieve:
+For questions about the historical cognition programme, also retrieve:
 `Operations/Audits/SRT_PASS19_VERTICAL_STRUCTURE_ACTIVE_SELECTABLE_SPACE_CORRECTION_2026-09-10.md`.
 
 ---
@@ -96,15 +96,15 @@ For the active cognition programme, also retrieve:
 
 ## 1. Mandatory Agent Contract
 
-After the minimal bootstrap, an agent must classify the task before deciding context depth.
+This profile is conditional depth navigation, not a universal startup file. Identify the actual task first.
 
-Fresh-session read order is owned by `AGENTS.md §Session Start`. Do not maintain a competing bootstrap list here. For the STATUS bootstrap step, consume the current-state surface through §0–§2 (landing ledger, programme state / owner pointers, controlling route); later STATUS theory/history sections are conditional context rather than universal fresh-session input.
+Task-driven entry is owned by `AGENTS.md §Session Start`. Read `STATUS.md §Fast Status` when the question concerns current execution, and follow historical pointers only for relevant topics. No universal bootstrap list.
 
 Select only the applicable profile and its task-relevant references. Ordinary Git, tooling or typo work does not become a theory task merely because this is an SRT repository. Reuse already-read unchanged context; old audits and full-domain maps are conditional, not universal prerequisites.
 
 Compression must not erase execution semantics. If an owning workflow or skill defines an ordered gate, stop condition, failure behavior or edit boundary, follow it explicitly rather than reconstructing a shorter substitute from model capability.
 
-After the minimal guard files are loaded:
+When additional context is needed:
 
 1. Identify the task profile below.
 2. Load authority anchors needed for definitions.
@@ -115,7 +115,7 @@ After the minimal guard files are loaded:
 7. Check open tensions or claim-status boundaries before making strong claims.
 8. State whether each important file is being used as canonical, current manuscript, bridge, support, evidence, backstage context, historical material, or operations provenance.
 
-Do not answer a substantial theory, book, or domain question from only the minimal bootstrap files.
+Ground substantial theory, book or domain work in actual relevant source/owner/evidence, not merely navigation.
 
 ---
 
@@ -127,9 +127,9 @@ Use when the user asks for a short definition, reminder, or status.
 
 Read:
 
-1. `SRT_AI_START.md`
-2. `CANONICAL_REGISTRY.md`
-3. `_SRT_SYMBOL_TABLE.md`
+1. `STATUS.md §Fast Status` for status; `SRT_AI_START.md` only for general theory orientation.
+2. `CANONICAL_REGISTRY.md` for definitions.
+3. `_SRT_SYMBOL_TABLE.md` for notation.
 4. the relevant canonical anchor if the term is `d`, `Psi_f`, `T_dir`, `L0/L1/L2`, or `G_theta`
 
 Output rule:
@@ -143,7 +143,7 @@ Use when the user asks to develop, harden, test, critique, extend, or repair SRT
 
 Read in this order, stopping when the active task is adequately grounded:
 
-1. current `STATUS.md` §0–§2 for programme state, current owner and route;
+1. for current execution only, `STATUS.md §Fast Status` for owner and route; otherwise the user's question and relevant author/owner sources;
 2. the latest relevant author adjudication / bounded work package named by current provenance when substantive meaning is in play;
 3. `CANONICAL_REGISTRY.md`;
 4. `Core_Law/SRT_Generative_Ontology_Spine.md` when the task touches ontology order, formation, position/perspective/Bearer routing, OPEN gates or old-canonical cleanup;
@@ -156,13 +156,13 @@ The 2026-09-05 author-reentry correction and reconstruction amendment remain imp
 
 Important:
 
-### 2026-09-27 cognition CURRENT NEXT retrieval note
+### 2026-09-27 cognition historical / conditional retrieval note
 
-When STATUS routes the active task to the pre-object generative orientation of cognition programme, load these first:
+For a question specifically concerning the historical pre-object generative orientation of cognition programme, retrieve these sources as needed. This is not CURRENT NEXT and does not release any execution HOLD:
 
 1. `01_Source_Intuition/SRT_AUTHOR_ADJUDICATION_PRIMITIVE_SELECTION_ANTI_TAUTOLOGY_STOP_AND_NEXT_ROUTING_2026-09-27.md` — current author closeout + next routing;
 2. `01_Source_Intuition/SRT_AUTHOR_ADJUDICATION_PREOBJECT_GENERATIVE_ORIENTATION_COGNITION_2026-09-26.md` — root author target;
-3. `Operations/Proposals/SRT_PREOBJECT_GENERATIVE_ORIENTATION_COGNITION_RESEARCH_PROGRAM_2026-09-26.md` — active neutral-science execution owner;
+3. `Operations/Proposals/SRT_PREOBJECT_GENERATIVE_ORIENTATION_COGNITION_RESEARCH_PROGRAM_2026-09-26.md` — historical neutral-science programme owner;
 4. `01_Source_Intuition/SRT_CROSS_LEVEL_SELECTION_FRESH_SESSION_GUARD_SOURCE_TRACE_2026-10-01.md` + `Operations/Audits/SRT_PASS19_VERTICAL_STRUCTURE_ACTIVE_SELECTABLE_SPACE_CORRECTION_2026-09-10.md` — source/provenance + active-selectable-space correction; apply the AGENTS same-target rule and do not promote history/writeback into the programme's whole target;
 5. `Operations/Proposals/SRT_FACING_HUMAN_IN_LOOP_GENERATIVE_CONFRONTATION_METHOD_V0_3_2026-09-27.md` + `01_Source_Intuition/SRT_AUTHOR_ADJUDICATION_FACING_V03_POST_REVIEW_CORRECTIVE_2026-09-27.md` — mandatory only when neutral results are promoted into SRT / GRG recut or cross-domain Facing claims;
 6. `Operations/Audits/SRT_L0_FACING_FIELD_H1_H2_H3_LEVEL_RECLASSIFICATION_2026-09-26.md` — H1/H2/H3 level discipline + E1-E4 evidence ladder;
@@ -192,7 +192,7 @@ canonical edit = NO.
 ### Facing reconstruction retrieval note — v0.2 historical pass / v0.3 future reconstruction guard
 
 
-When STATUS routes the active task to the 2026-09-26 Facing reconstruction / simplification pass, load these before broad historical or neighbor material:
+When a question concerns the historical 2026-09-26 Facing reconstruction / simplification pass, retrieve these before broad historical or neighbor material:
 
 1. `01_Source_Intuition/SRT_AUTHOR_ADJUDICATION_PR1069_FACING_METHOD_CORRECTIVE_2026-09-26.md` — controlling author corrective for the historical bounded pass;
 2. `Operations/Proposals/SRT_FACING_RECONSTRUCTION_SIMPLIFICATION_METHOD_V0_1_2026-09-26.md` — historical v0.2 execution owner for #1071;
@@ -368,6 +368,22 @@ Rule:
 - Prefer machine-checkable routing and CI checks over another prose-only policy layer.
 
 ---
+
+## 2.9 Topic-specific guards formerly in the startup file
+
+The pre-launchpad text remains byte-preserved at `Archive/root_misc/SRT_AI_START_2026-12-02_PRE_LAUNCHPAD.txt` (historical routing/provenance, not another authority or required preload). Retrieve relevant portions under current owners and scoped supersession:
+
+| Topic | Direct owner / historical locator |
+|---|---|
+| Selection / One / occurrence vs sedimentation | Spine, L0 Metaphysics, 21 Minimal Axioms, One Formation; 2026-09-22 GRG author adjudication; former §1.1/§10 |
+| Constitution interface, reflexivity, bearer vs ontology, world-side formation vs objectification | Spine and local owners; amendment §§3–8 and applicable GOV-CONST01; former §§2/8 |
+| Source recovery / domain framework / material re-entry | `Operations/Proposals/SRT_CONSTITUTION_SOURCE_RECOVERY_MAP_2026-08-29.md`, actual domain owner, Architecture v2, framework template, material pipeline; former §§4/5/11 |
+| Symbol, proxy, d/q/o, sigma | symbol table, canonical d/Psi_f/T_dir owners, downstream guardrails, Individuation; `Operations/Audits/SRT_SIGMA_PREMATURE_DEINDEXING_WORKED_EXAMPLE_2026-08-29.md`; former §§7/9/10 |
+| AI bearing / subjecthood / suffering / agency / mediation | `AI/AI_POSITIONING_NOTE.md §2` and AI claim status; former §13 Three-Stage Bearing Evidence Review; preserve namespaces |
+| Claim levels / formal comparison / publication | Claim Ladder, Claim Mode Audit, §4.2, GOV-SUB01/SYN01, manuscript owner; former §§12/14/15 |
+| R5 / execution and HOLD | STATUS Fast Status and specific work package; topic-specific history pointers |
+
+No historical stage procedure gets execution authority from this table; formal gates follow their actual owner. Do not repeat a universal comparison/audit before ordinary construction.
 
 ## 3. Connector-Safe Reading Rules
 

@@ -116,13 +116,6 @@ Use this if you want a map of the whole repository without getting lost in opera
 
 This path is for repository work. Ordinary readers should not start here.
 
-1. [`AGENTS.md`](AGENTS.md)
-2. [`SRT_AI_START.md`](SRT_AI_START.md)
-3. [`STATUS.md`](STATUS.md)
-4. [`_SRT_INDEX.md`](_SRT_INDEX.md)
-5. [`_SRT_SYMBOL_TABLE.md`](_SRT_SYMBOL_TABLE.md)
-6. [`_SRT_AGENT_RETRIEVAL_PROFILE.md`](_SRT_AGENT_RETRIEVAL_PROFILE.md)
-7. [`Governance/SRT_CANONICAL_FREEZE.md`](Governance/SRT_CANONICAL_FREEZE.md)
-8. [`Governance/SRT_EDIT_PROTOCOL.md`](Governance/SRT_EDIT_PROTOCOL.md)
+Read [`AGENTS.md`](AGENTS.md) first and select its direct route. For general theoretical orientation use [`SRT_AI_START.md`](SRT_AI_START.md); for continuing current execution use [`STATUS.md`](STATUS.md). For definitions, history, notation or writeback use the relevant route rather than loading every entry.
 
 For theory advancement, book writing, domain deep-dives, material fusion, or public-facing drafting, do not stop at the minimal agent path. Use [`_SRT_AGENT_RETRIEVAL_PROFILE.md`](_SRT_AGENT_RETRIEVAL_PROFILE.md) to load the right non-canonical support context without treating it as definition authority.

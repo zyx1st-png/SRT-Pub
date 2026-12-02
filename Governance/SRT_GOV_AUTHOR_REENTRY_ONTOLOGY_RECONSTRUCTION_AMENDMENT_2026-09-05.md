@@ -317,8 +317,7 @@ SRT organization without asserting that SRT derives, contains or replaces them.
 
 **Constructive and critical symmetry.** Assess unsupported universal assertions, factual/logical conflicts and strong rival accounts **and** unwarranted deflation, empty caveats, altered author questions, deleted viable conjectures or neighbor vocabulary silently substituted into the author's language. Findings should help reconstruct/retain/reject an actual proposition, not automatically shrink it. A genuine counterexample can defeat a claim; lack of verification alone does not refute an open question. In exploratory conversation, report consequential discovered conflicts or verified prior formulations briefly and with sources; full `外部对照三项` formatting belongs to explicit comparison, substantive claim review and publication-facing tasks, per the 10-07 owner as narrowed by the 10-18 source.
 
-**Constructive work.** Reuse U-mode / O-track; do not create another mode, ladder or
-per-turn ledger. In an existing bounded work package, make recoverable:
+**Constructive work.** U-mode / O-track remain useful descriptions of relevant mapping work, not required labels or fixed headers for ordinary dialogue or native research tasks. Do not create another mode, ladder or per-turn ledger. For an existing bounded work package, make recoverable as appropriate:
 
 ```text
 SRT root question and author / K constraints
@@ -351,7 +350,7 @@ independent verification; record unresolved objections and actual review disposi
 **Comparison trigger.** Run a bounded novelty / non-substitutability / superiority
 comparison when the task explicitly requests it, or when an actual claim asserts
 uniqueness, irreducibility, superiority, or an additional predictive/intervention role.
-Record that claim and comparator; if meaning is still open, identify the burden but
+Record that claim, named source-native comparator, exact explanatory target and checked outcome when comparison is performed; no fixed U/N form is required in ordinary exploration. If meaning is still open, identify the burden but
 do not invent an author decision or assign a premature verdict. Do not trigger N-mode
 merely because a source already explains something. Conversely, omitting a label does
 not exempt an actual comparative claim from its burden. At work-package review, read
@@ -363,6 +362,8 @@ comparative assertion was found in the reviewed text, with its revision/section 
 If a comparison is due, route it to the scoped audit; unsupported wording may instead
 be withdrawn or retained as an explicitly unverified proposal without erasing a paid
 adverse verdict. This review itself does not force a full novelty search.
+
+**Same-target and local no-gain.** Comparison absorbs only the explanatory target actually preserved without importing it under another name. A downstream implementation does not establish upstream Selection or whole-architecture dispensability. Local no-increment narrows that claim, not independent theory inventory; retain source-native ownership and separately justify farther-level increment. See 2026-09-29 local-no-gain and 2026-10-01 same-target author sources, and GOV-CONST01 §8.0a–e.
 
 **Universal critical duties.** All substantive claims still face the appropriate logic,
 source, counterexample and factual checks. Necessity requires an argument and exposure
@@ -379,8 +380,7 @@ neighbor absorption alone. Do not re-ask settled meaning or routinely seek permi
 for authorized retrieval, formatting and synchronization. New substantive meaning is
 not inferred from 'continue' or contextual acceptance of an earlier formulation.
 
-**Direction and review.** Reuse ChoiceMap root-return triggers and six-round budget;
-one turn's local coherence does not establish relevance to the root. AI handles
+**Direction and review.** Use ChoiceMap root-return triggers and six-round budget only for selected bounded ChoiceMap decision/trace tasks; ordinary open inquiry has no mandatory round count. Local coherence alone does not establish relevance to the root. For formal substitution/novelty comparison, two consecutive narrower-only substitution passes prompt bounded root-return or scope revision; for an asserted cross-domain increment, apply GOV-CONST01 §8.0c to the same proposed relation. Neither trigger limits ordinary candidate generation or open mapping. Report actual adverse findings and avoid indefinite empty repetition. AI handles
 source recovery, constructive synthesis, critical checks and engineering; the author
 owns meaning and direction. Role separation is not independent review. When extra
 review is used, identify actual reviewer/model, input scope, reviewed revision,
