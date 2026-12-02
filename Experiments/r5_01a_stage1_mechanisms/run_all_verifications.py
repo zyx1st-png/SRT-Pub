@@ -504,12 +504,11 @@ def verify_s2_full_5d_and_calibrations() -> dict:
         "standard_float_roundoff": run_s2_two_switch_control("standard_float_roundoff"),
         "explicit_perturbation_1e-3_rad": run_s2_two_switch_control("explicit_perturbation", pert_rad=1e-3),
     }
-    # Assert exact structural separation:
+    # Assert exact structural separation (cross-platform deterministic arms only):
     # 1. Strict antipodal clamp stays permanently on single-aligned 3D saddle (p ~ 0.4516 at t=400)
     assert two_switch_perturbation_control["strict_antipodal_clamp"]["t400"]["p"] > 0.40
-    # 2. Standard float roundoff escapes late -> still high at t=120, extinct by t=400
-    assert two_switch_perturbation_control["standard_float_roundoff"]["t120"]["p"] > 0.40
-    assert two_switch_perturbation_control["standard_float_roundoff"]["t400"]["p"] < 0.02
+    # 2. Standard float roundoff arm is recorded for diagnostic provenance only (no cross-platform
+    #    hard assertion, because saddle-escape timing depends on IEEE-754 roundoff trajectory).
     # 3. Explicit 1e-3 rad perturbation escapes promptly -> already extinct by t=120 & t=400
     assert two_switch_perturbation_control["explicit_perturbation_1e-3_rad"]["t120"]["p"] < 0.02
     assert two_switch_perturbation_control["explicit_perturbation_1e-3_rad"]["t400"]["p"] < 0.02
@@ -655,8 +654,9 @@ def verify_c2_cross_org() -> dict:
             # Operational physical two-point perturbation differencing ONLY via even scalar U_AB!
             gA_raw = 0.5 * (U_fn(phiA, phiB, thA + hA, thB, wA, wB) - U_fn(phiA, phiB, thA - hA, thB, wA, wB))
             gB_raw = 0.5 * (U_fn(phiA, phiB, thA, thB + hB, wA, wB) - U_fn(phiA, phiB, thA, thB - hB, wA, wB))
-            gA = 0.0 if abs(gA_raw) < sensor_floor else gA_raw
-            gB = 0.0 if abs(gB_raw) < sensor_floor else gB_raw
+            # Closed sensing deadzone boundary (|g_raw| <= sensor_floor => 0), unified with S_max <= sensor_floor
+            gA = 0.0 if abs(gA_raw) <= sensor_floor else gA_raw
+            gB = 0.0 if abs(gB_raw) <= sensor_floor else gB_raw
 
             if a_active:
                 thA += dt * eta_th * gA

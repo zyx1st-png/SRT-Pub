@@ -110,7 +110,7 @@ $$\dot w_k = \nu_w + \eta_w u_k\Phi_k - \mu_w w_k - \gamma_{\text{cap}}\frac{w_k
 | 双切换相位处理（$\chi=1.65$） | $t=120$ 时 $p$ | $t=400$ 时 $p$ | 进入双对齐时刻 $t_{\text{dual}}$ | 熄火时刻 $t_{\text{ext}}$ ($p<0.10$) | 对齐后熄火耗时 | 机制解读 |
 |---|---|---|---|---|---|---|
 | **严格反相钳制（`sin(π)≡0`）** | `0.45162` | **`0.45161`** | 永不脱离 | 永不熄火 | — | 停留在单对齐 3D 稳定相位鞍点（与 ChatGPT 独立复现 5 位一致） |
-| **普通浮点计算（舍入触发）** | `0.55401` | **`0.00663`** | `117.62 s` | `136.77 s` | **`19.15 s`** | 舍入噪声制造约 `37 s` 额外鞍点滞留；不可把舍入等待时间误读为纯组织延迟 |
+| **普通浮点计算（舍入触发，仅作诊断记录）** | `0.55401` | **`0.00663`** | `117.62 s` | `136.77 s` | **`19.15 s`** | 舍入噪声制造约 `37 s` 额外鞍点滞留；因依赖 IEEE-754 舍入路径，主脚本中仅作诊断性记录、不设跨平台强断言 |
 | **显式微小扰动（`+1e-3 rad` at $t=40$）** | **`0.00663`** | **`0.00663`** | `80.79 s` | `98.33 s` | **`17.54 s`** | 确定性脱离反相鞍点；双对齐后的真实幽灵熄火耗时稳定约 `17.5–19.2 s` |
 
 ### 3.4 成功反向再生产探测条件的反例校准（回应校准项 1：$\lambda > 8 C_0$）
@@ -135,7 +135,8 @@ $$\dot w_k = \nu_w + \eta_w u_k\Phi_k - \mu_w w_k - \gamma_{\text{cap}}\frac{w_k
   $$\hat g_A^{\text{raw}} = \frac{U_{AB}(\theta_A+h_A,\theta_B)-U_{AB}(\theta_A-h_A,\theta_B)}{2} = \frac{K_{AB}}{2}\sin\psi_{AB}\sin h_A,\qquad K_{AB}=g_{AB}w_A w_B.$$
 - **100% 对称局部方程**（$i\in\{A,B\}$ 共用同一组参数 $g_{AB}=1.6, \epsilon_s=0.012, h_{\max}=0.5, K_h=0.2, \nu_p=0.015, a_p=1.7, K_p=0.35, \mu_p=0.55, \chi_w=1.85, \lambda_U=0.10, w_0=0.12, \eta_r=1.0, \mu_r=0.45$）：
   $$\dot w_i = \eta_r U_{AB}(1-w_i)-\mu_r(w_i-w_0),\qquad \Gamma_i = \mu_p+\chi_w w_i-\lambda_U U_{AB},$$
-  $$\dot p_i = \nu_p + \frac{a_p(0.85+2.5|\hat g_i|)p_i^2}{K_p^2+p_i^2} - \Gamma_i p_i,\qquad \dot\theta_i = \eta_\theta \operatorname{clip}_{\epsilon_s}(\hat g_i).$$
+  $$\dot p_i = \nu_p + \frac{a_p(0.85+2.5|\hat g_i|)p_i^2}{K_p^2+p_i^2} - \Gamma_i p_i,\qquad \dot\theta_i = \eta_\theta \hat g_i,\qquad \hat g_i = \begin{cases} 0, & |\hat g_i^{\text{raw}}| \le \epsilon_s, \\ \hat g_i^{\text{raw}}, & |\hat g_i^{\text{raw}}| > \epsilon_s. \end{cases}$$
+  （代码实现与解析判据统一采用闭死区口径 $|\hat g_i^{\text{raw}}| \le \epsilon_s \Rightarrow \hat g_i = 0$，与下文 $S_{\max} \le \epsilon_s$ 严格一致。）
 
 ### 4.2 四类历史/参数效应的严格分离实测（回应校准项 3）
 本轮补做**完全相同初始状态** $(w_A,w_B,p_A,p_B)=(0.60,0.60,0.50,0.50)$ 的对照实验：$H_{\text{sym}}$ 无早期冲击；$H_{\text{asym}}$ 仅在 $t\in[5,12]$ 对 $A$ 施加短暂局部负荷冲击（$\Delta\Gamma_A=+1.5$），**$t>12$ 后冲击彻底归零，双方方程与环境完全一致**。至 $t=59.5$ 时，两者呈现出**小数点后四位匹配（`0.6616` vs `0.6615`）的当前整体输出与接口权重**，却稳定在截然不同的内部职责结构上：
