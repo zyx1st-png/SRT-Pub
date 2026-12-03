@@ -20,7 +20,7 @@ Repository runtime and task routing. Paths are relative to repository root. CLAU
 | Continue current formal research / handoff | `STATUS.md §Fast Status` + its actual work package; use merged main, not open PR/chat as current authority |
 | Definition / notation | `CANONICAL_REGISTRY.md §C` + relevant owner; `_SRT_SYMBOL_TABLE.md` for notation |
 | Counterexamples / mechanisms / domain | `Core/SRT_OPEN_TENSIONS.md`, domain README/owner, `03_Bridges/BRIDGE_INDEX.md`, relevant evidence and audits |
-| Historical / D-C / source recovery | `01_Source_Intuition/`, `90_Backstage/Incubation/`, `Operations/Audits/`, `Operations/Material_Log/`, archive and `_SRT_PARKED_INDEX.md`; retrieval profile §0.1 for accepted analysis |
+| Historical / D-C / source recovery | `01_Source_Intuition/`, `90_Backstage/Incubation/`, `Operations/Audits/`, `Operations/Material_Log/`, archive and `_SRT_PARKED_INDEX.md`; retrieval profile §0.1 for accepted analysis. For series-wide D-C work, start from `01_Source_Intuition/SRT_DC_PRIMORDIAL_DIALOGUE_DIRECTION_2026-11-30.md §五` and check directory entries for additional cross-model records; do not rely on a single filename pattern. Distinguish merged author sources from open-PR material. |
 | Book | Book-Writing Hard Guard below |
 | Materials / papers / public work | Relevant pipeline below; `papers/` manuscript/scientific package; `05_Public_Release/PUBLIC_GUARDRAILS.md` |
 | Formal execution / writes / review / submission | `Governance/README.md` and relevant execution owner; STATUS for current execution |

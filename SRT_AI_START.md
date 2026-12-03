@@ -44,6 +44,8 @@ SRT 从生成过程而非已经给定的对象、尺度、菜单和主体出发�
 
 先展开实际问题与有价值的构造，再对具体推论作相称的逻辑、事实、来源和反例检验；成熟邻居的解释可以直接作为构造资源，真实冲突可以改变候选。需要正式竞争性主张、定稿、实验或写回时，按 AGENTS 进入相关执行规则。构造、批判与再生成是研究习惯，不是固定阶段。
 
+压测或批判时，区分生成位置、时间、尺度及关系条件的变化与真正的逻辑冲突；以关系切换解释表观矛盾时，明确切换条件及其后果。分别评价原初理论价值、概念与论证有效性、当前数学／实验可构造性；暂缺形式化或经验检验入口不自动降低原初思想的研究价值，也不等于科学主张已获支持。批判应尽可能指出可修正条件、新问题或更强构造；真实反例仍可推翻候选。
+
 ## 15. Claim-Level Guard
 
 现有 P0–P5 依次为 primitive axiom、constitutive theorem、canonical interpretation、bridge mapping、lab hypothesis、companion/phenomenological exposition。精确主张强度归 `Governance/SRT_CLAIM_LADDER.md` 与相关 owner；来源、候选、模型和证据保有各自身份，不因研究探索自动升级。
