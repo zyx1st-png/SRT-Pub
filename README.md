@@ -230,7 +230,7 @@ Governance and Operations are necessary maintenance layers, not the first face o
 
 - `AGENTS.md`：运行协议主入口
 - `CLAUDE.md`：Claude 兼容包装层
-- `SRT_AI_START.md`：AI 最小首读入口
+- `SRT_AI_START.md`：通用理论生成入口（按题加载）
 - `STATUS.md`：当前状态面板
 - `_SRT_INDEX.md`：机器索引
 - `ANNEX_REGISTRY.md`：annex / interface 层注册表

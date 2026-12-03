@@ -1,16 +1,16 @@
 ---
-id: SRT-CONTEXT-BUNDLE-DOMAIN-AI-2026-11-29
+id: SRT-CONTEXT-BUNDLE-DOMAIN-AI-2026-12-03
 type: context_bundle
 status: active
 layer: meta
 epistemic_layer: os
 claim_mode: navigation
 canonical: false
-generated: 2026-11-29
-source_commit: e20929151
-source_branch: chore/bundles-post-1177-squash-refresh
+generated: 2026-12-03
+source_commit: 5ec05da7f
+source_branch: governance/research-launchpad-phase2-2026-12-02
 source_dirty: false
-inputs_digest: 863025dfd39b437d
+inputs_digest: 29de24eda61e4aa6
 ---
 
 # SRT AI 领域上下文包
@@ -26,9 +26,9 @@ inputs_digest: 863025dfd39b437d
 
 | 项 | 值 |
 |---|---|
-| 生成日期 | 2026-11-29 |
-| 来源 commit | `e20929151` |
-| 来源分支 | `chore/bundles-post-1177-squash-refresh` |
+| 生成日期 | 2026-12-03 |
+| 来源 commit | `5ec05da7f` |
+| 来源分支 | `governance/research-launchpad-phase2-2026-12-02` |
 | 生成时来源工作树有改动 | 否 |
 | 包含文件数 | 6 |
 
@@ -237,39 +237,11 @@ ST-A 已经吸收旧审计结果：former P1-T07 不再是 P1 theorem。P1 只�
 
 ### 15. Claim-Level Guard
 
-The P0–P5 ladder remains historical/canonical authority until a separate audit and
-author decision reclassify it (see §6 and `STATUS.md` current authority anchors). Reconstructing
-SRT's highest identity does not by itself retire it.
+现有 P0–P5 依次为 primitive axiom、constitutive theorem、canonical interpretation、bridge mapping、lab hypothesis、companion/phenomenological exposition。精确主张强度归 `Governance/SRT_CLAIM_LADDER.md` 与相关 owner；来源、候选、模型和证据保有各自身份，不因研究探索自动升级。
 
-- P0: primitive axiom
-- P1: constitutive theorem
-- P2: canonical interpretation
-- P3: bridge mapping
-- P4: lab hypothesis
-- P5: companion / phenomenological exposition
+### 14. Minimal Answer Protocol
 
-Do not promote bridge or lab claims into core claims. In particular:
-
-- fitness beats truth is not P0;
-- assembly thresholds are not P0/P1;
-- holographic duality is not P0/P1;
-- ghost-operator universality is a bridge unless separately hardened;
-- AI-domain claims do not define the SRT core.
-
-Owner: `Governance/SRT_CLAIM_LADDER.md`.
-
-### 14. Minimal answer protocol
-
-For substantive SRT answers:
-
-1. Use the selected retrieval profile and current STATUS controlling sources. Architecture v2 is conditional on domain framework work, not every technical task.
-2. Resolve definitions through Registry §C and compatible owners; distinguish author intuition, candidate reconstruction, canonical claim, bridge/model, evidence and governance.
-3. Check the relevant owner boundaries and OPEN tensions before claiming closure. Use source-native evidence and allow counterexamples to change the answer.
-4. For ontology/Constitution work, preserve author convergence and U/N-mode. An asserted comparative gain requires its bounded claim and comparator; ordinary O-track work has no novelty permission gate.
-5. Apply domain/deep-well gates only when that programme is in scope. Pilot results do not establish whole-SRT identity.
-6. Complete the requested answer or edit, report relevant evidence and remaining gaps, and avoid re-asking settled decisions.
-
----
+先展开实际问题与有价值的构造，再对具体推论作相称的逻辑、事实、来源和反例检验；成熟邻居的解释可以直接作为构造资源，真实冲突可以改变候选。需要正式竞争性主张、定稿、实验或写回时，按 AGENTS 进入相关执行规则。构造、批判与再生成是研究习惯，不是固定阶段。
 
 ## §0.4 Manifest 差异报告（本包 vs `CANONICAL_REGISTRY.md`）
 

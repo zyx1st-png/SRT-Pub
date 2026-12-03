@@ -10,7 +10,7 @@ updated: 2026-12-02
 
 # SRT 当前状态仪表盘
 
-> 本页是当前状态与执行路由，不是理论定义权威。现行启动规则仍由 `AGENTS.md §Session Start` 控制。
+> 本页是当前状态与执行路由，不是理论定义权威。现行按任务路由仍由 `AGENTS.md §Session Start` 控制。
 > **记录口径**：记录已落地事实和由已落地治理/作者裁决支持的 programme state；未合并 PR 自身 lifecycle 不属于当前事实，未合并 PR 号不得充当状态 owner。进行中的 owner cycle 由 owner 文件或 bounded work package 指称。见 `Governance/SRT_EDIT_PROTOCOL.md` 和 `scripts/check_status_recording_rule.py`。
 
 ## Fast Status

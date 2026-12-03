@@ -14,6 +14,8 @@ updated: 2026-09-08
 
 # SRT Governance Hub
 
+> 执行门禁导航：由 AGENTS 按具体行动调用，而非每次理论研究首读。研究构造按问题取用作者源、理论和证据；写回、正式实验/立项、主张硬化、投稿及相应审核使用本页实际规则。普通开放探索不强制 U/N 表头、两轮或六轮预算；详细范围由 §4.2、GOV-CONST01、GOV-SUB01 与 ChoiceMap owner 控制。
+
 本目录保存 SRT 仓库的治理、编辑边界、claim 分级、文档工程与质量检查材料。
 
 ## Proportionality Principles（治理比例原则 · 2026-07-20）

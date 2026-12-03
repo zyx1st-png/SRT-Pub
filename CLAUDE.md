@@ -2,7 +2,7 @@
 
 Claude / Claude Code compatibility entry for SRT-Pub.
 
-Read [AGENTS.md](AGENTS.md) and follow its Session Start. Use [_SRT_AGENT_RETRIEVAL_PROFILE.md](_SRT_AGENT_RETRIEVAL_PROFILE.md) for the task-specific context route instead of expanding every conditional programme source by default. This wrapper adds no independent bootstrap, edit protocol or authorization gate.
+Read [AGENTS.md](AGENTS.md) and follow its Session Start. Use the direct task route in AGENTS; [_SRT_AGENT_RETRIEVAL_PROFILE.md](_SRT_AGENT_RETRIEVAL_PROFILE.md) is conditional depth navigation, not required startup. This wrapper adds no independent bootstrap, edit protocol or authorization gate.
 
 When an owning skill/workflow defines an ordered gate, stop condition or failure rule, keep that execution contract explicit; do not infer a shorter replacement merely because the surrounding wrapper is compressed.
 

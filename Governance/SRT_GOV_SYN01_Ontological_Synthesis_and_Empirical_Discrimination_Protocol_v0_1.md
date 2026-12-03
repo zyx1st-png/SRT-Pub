@@ -206,7 +206,9 @@ The strongest case may combine a coherent synthesis with a genuine discriminator
 
 ## 5. Relationship to GOV-SUB01
 
-`GOV-SUB01` remains mandatory when SRT claims:
+`GOV-SUB01` remains mandatory for actual formal claims or promotion listed below, not a gate on generating provisional ideas. A candidate mechanism may be constructed and criticized on its own terms; it must not be described as a paid increment or adopted owner without satisfying the relevant burdens. O/D are claim distinctions, not required per-turn headers.
+
+The audit applies when SRT formally claims:
 
 - irreducibility;
 - indispensability;

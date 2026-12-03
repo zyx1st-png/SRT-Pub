@@ -53,7 +53,9 @@ This file governs theory editing and model comparison. It does not define SRT on
 
 ## 1. When the protocol must be used
 
-Run a subtractive audit before:
+For actual formal hardening, editing or claimed comparative increment, run a subtractive audit before the following actions. A clearly marked exploratory candidate, temporary working label, open mechanism construction or discussion is not such an action and does not require subtraction as permission to think. An explicit request for a subtractive audit triggers the relevant scope; substantive necessity, logic, factual evidence and real counterexamples remain required where claimed. Actual comparative assertions trigger the corresponding §4.2 audit regardless of label.
+
+Run the appropriate audit before:
 
 1. introducing a new P0 primitive;
 2. promoting a P2 interpretation to P1;

@@ -167,11 +167,7 @@ Spirituality 板块现在有三条入口：
 
 ## 我想做批评、协作或改文
 
-1. `AGENTS.md`
-2. `SRT_AI_START.md`
-3. `STATUS.md`
-4. `Governance/SRT_CANONICAL_FREEZE.md`
-5. `Governance/SRT_EDIT_PROTOCOL.md`
+先读 `AGENTS.md` 并按当前问题直达；理论探索按题读 `SRT_AI_START.md`，继续当前执行读 `STATUS.md`，实际改文/执行按行动读 `Governance/README.md` 与对应 owner。
 
 ## Two-Axis Reading Map
 
@@ -198,7 +194,7 @@ Spirituality 板块现在有三条入口：
 
 - `README.md`：公开入口
 - `AGENTS.md`：运行协议
-- `SRT_AI_START.md`：AI 最小首读入口
+- `SRT_AI_START.md`：通用理论生成入口（按题加载）
 - `STATUS.md`：当前状态面板
 - `_SRT_INDEX.md`：机器索引
 - `SRT_Navigation_Map.md`：人类阅读地图

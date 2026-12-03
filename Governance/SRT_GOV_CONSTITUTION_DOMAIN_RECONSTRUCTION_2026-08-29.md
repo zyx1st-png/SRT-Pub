@@ -22,15 +22,13 @@ tags: [Governance, Constitution, DomainResearch, AuthorConvergence, Reflexivity,
 
 ## 0. Scope
 
-This protocol governs the current identity-level reconstruction of SRT.
-
-It does **not** itself change canonical definitions. Existing freeze/edit rules remain in force. Where this protocol and an older active execution plan conflict on current programme direction, the 2026-08-29 Constitution + Domain blueprint controls programme sequencing; canonical authority remains unchanged until separately edited.
+This protocol records the 2026-08-29 Constitution/domain reconstruction stage and retains applicable subject-specific governance. That stage's blueprint, identity-freeze programme, fixed reconstruction passes and Phase-1 document budget are retired as universal execution rules after R1–R4 closeout. They remain historical evidence and reusable methods for an explicitly selected scoped task. Current execution is owned by STATUS Fast Status; current collaboration by the 2026-09-05 amendment §4.2 as updated. Independent author-convergence, canonical edit/freeze, reflexivity, reader-entry, source fidelity, comparison/claim and HOLD boundaries remain in force in their actual scope. This protocol does not define or alter canonical theory.
 
 ---
 
 ## 1. Identity freeze rule
 
-Current programme identity:
+Historical 2026-08-29 programme identity (superseded within later author adjudications; not an exhaustive current identity):
 
 ```text
 SRT Constitution = bearer-involved perspective framework
@@ -256,7 +254,7 @@ Amendment §10 and its named HOLD / failure routes remain controlling. The progr
 
 For the **same proposed SRT relation**, do not accumulate an open-ended series of mappings whose only result is source-owned local explanation plus unearned "future convergence value."
 
-Default trigger:
+For an asserted cross-domain comparative increment concerning the same proposed relation, retain this bounded stop-loss trigger (not a general exploration limit):
 
 ~~~text
 two consecutive competent mappings
@@ -513,7 +511,7 @@ Persistent limits:
 
 ### Phase-1 quantitative budget
 
-For **Phase 1 source recovery** specifically:
+For the historical **Phase 1 source recovery** specifically (not a global present-day artifact cap):
 
 ```text
 new programme / governance / map / router / index files = 0
