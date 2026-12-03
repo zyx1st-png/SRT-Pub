@@ -7,8 +7,8 @@ epistemic_layer: os
 claim_mode: navigation
 canonical: false
 generated: 2026-12-03
-source_commit: 5ec05da7f
-source_branch: governance/research-launchpad-phase2-2026-12-02
+source_commit: 84a9ae347
+source_branch: hotfix/context-bundles-post-1188-2026-12-03
 source_dirty: false
 inputs_digest: 29de24eda61e4aa6
 ---
@@ -27,8 +27,8 @@ inputs_digest: 29de24eda61e4aa6
 | 项 | 值 |
 |---|---|
 | 生成日期 | 2026-12-03 |
-| 来源 commit | `5ec05da7f` |
-| 来源分支 | `governance/research-launchpad-phase2-2026-12-02` |
+| 来源 commit | `84a9ae347` |
+| 来源分支 | `hotfix/context-bundles-post-1188-2026-12-03` |
 | 生成时来源工作树有改动 | 否 |
 | 包含文件数 | 11 |
 
