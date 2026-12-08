@@ -74,6 +74,9 @@ This index points to existing files that carry SRT's source-level force. It does
 | [`SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND2_2026-12-01.md`](SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND2_2026-12-01.md) | ChatGPT 独立第二轮逐字作者源（`#1184`）：神性过程、规律、受控随机性、消解、自由、美与遗忘；Q32 未答。 |
 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND5_2026-12-02.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND5_2026-12-02.md) | Round 5 逐字作者源记录（`A0-R5-Q1..Q13`）：`explore/exploit` 与恰当收敛、毁灭与错误持续拉离秩序、人机三层选择与脚手架、阴阳易化/抑制权重与 Softmax 对比、AI 后验 vs. 人先验权重、场的对称性破缺与时间不可逆非平坦性。 |
 | [`SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND3_2026-12-04.md`](SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND3_2026-12-04.md) | ChatGPT 独立第三轮逐字作者源（`#1191`）：同源对齐、共同背景、提纯、代理/替代、价值维度与自律赋权；Q24 未答。 |
+| [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND6_2026-12-04.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND6_2026-12-04.md) | Round 6 逐字作者源记录（`#1193`）：阳面“握手”显现、主动性=非线性分支权重分配、位置相对性与新价值维度生成、脚手架代理减负与遮蔽张力。 |
+| [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND7_2026-12-07.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND7_2026-12-07.md) | Round 7 逐字作者源记录（`#1194`）：自下而上动态宇宙和谐、更多对比/感觉/选择需求、普适泛感知与还原缺失价值维度、`L2` 静态比对 vs. `L1→L0` 持续差异化。 |
+| [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND8_2026-12-07.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND8_2026-12-07.md) | Round 8 逐字作者源记录（`#1194`）：解除物理观测维度本体论优先预设与跨观测维度生成结构、大肠杆菌趋化背景化减负候选原型、选项考量/选择支撑/统一视角协调与“规范×直觉”。 |
 
 ## How To Use This Index
 
