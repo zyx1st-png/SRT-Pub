@@ -77,6 +77,7 @@ This index points to existing files that carry SRT's source-level force. It does
 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND6_2026-12-04.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND6_2026-12-04.md) | Round 6 逐字作者源记录（`#1193`）：阳面“握手”显现、主动性=非线性分支权重分配、位置相对性与新价值维度生成、脚手架代理减负与遮蔽张力。 |
 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND7_2026-12-07.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND7_2026-12-07.md) | Round 7 逐字作者源记录（`#1194`）：自下而上动态宇宙和谐、更多对比/感觉/选择需求、普适泛感知与还原缺失价值维度、`L2` 静态比对 vs. `L1→L0` 持续差异化。 |
 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND8_2026-12-07.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND8_2026-12-07.md) | Round 8 逐字作者源记录（`#1194`）：解除物理观测维度本体论优先预设与跨观测维度生成结构、大肠杆菌趋化背景化减负候选原型、选项考量/选择支撑/统一视角协调与“规范×直觉”。 |
+| [`SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND4_2026-12-08.md`](SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND4_2026-12-08.md) | ChatGPT 独立第四轮逐字作者源（`#1196`）：选择的重要性、选择缺席、代理与跨尺度能力生成、无遮蔽比对、去门控与归一化、主动性；Q11 未答。 |
 
 ## How To Use This Index
 
