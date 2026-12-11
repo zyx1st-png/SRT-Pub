@@ -16,6 +16,7 @@ named_comparator: none
 n_mode_triggered: false
 dependency:
   - 01_Source_Intuition/SRT_DC_PRIMORDIAL_DIALOGUE_DIRECTION_2026-11-30.md
+  - 01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND1_2026-11-28.md
   - 01_Source_Intuition/SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND3_2026-12-04.md
   - 01_Source_Intuition/SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND4_2026-12-08.md
   - 01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND6_2026-12-04.md
