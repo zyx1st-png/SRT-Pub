@@ -81,6 +81,7 @@ This index points to existing files that carry SRT's source-level force. It does
 | [`SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND5_2026-12-11.md`](SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND5_2026-12-11.md) | ChatGPT 第五轮作者源（2026-12-11）：物理扩散入口、拒绝后果回流惯性、具体位置的属性展开、完整本体与多视角认识、SRT 的认识论定位、可比对性同源；Q10 定向性与价值未答。 |
 | [`SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND6_2026-12-11.md`](SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND6_2026-12-11.md) | ChatGPT 第六轮作者源（2026-12-11）：位置伴随生成、混沌非均匀/非对称、垂直结构绑定与易化抑制、属性为方向性实际化、更长远方向、生成性感知；Q07 未答。 |
 | [`SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND7_2026-12-11.md`](SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND7_2026-12-11.md) | ChatGPT 第七轮作者源（2026-12-11）：方向性的递归生成、一与多及对象化切片、共同维度与连续性、场性垂直结构、选择性配置与细胞膜；跨位置共同维度生成未决。 |
+| [`SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND8_2026-12-11.md`](SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND8_2026-12-11.md) | ChatGPT 第八轮作者源（2026-12-11）：原初选择同源性、生存为位置维持、一与多一体、连续个体与广延、未实现方向、现实与更多更好的可能性；「更好」须优先回溯前轮。 |
 
 ## How To Use This Index
 
