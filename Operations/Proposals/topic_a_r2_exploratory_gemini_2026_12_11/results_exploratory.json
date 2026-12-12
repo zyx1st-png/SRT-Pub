@@ -1,0 +1,214 @@
+{
+  "scope": "Isolated exploratory numerical verification for SRT Topic A Round 2 (Gemini); non-canonical, no R5 sealed data.",
+  "model_D_susceptibility_coupling": {
+    "isolated_P1_angle_deg": 0.0,
+    "isolated_P2_angle_deg": 60.0,
+    "coupling_scan_at_lam_perp_0_25": [
+      {
+        "g": 0.0,
+        "lam_perp": 0.25,
+        "loop_spectral_radius": 0.0,
+        "sigma_max": 1.0,
+        "sigma_min": 0.25,
+        "anisotropy_ratio": 4.0,
+        "joint_principal_angle_deg": 0.0,
+        "angular_deviation_from_P1_deg": 0.0,
+        "angular_deviation_from_P2_deg": 60.0
+      },
+      {
+        "g": 0.3,
+        "lam_perp": 0.25,
+        "loop_spectral_radius": 0.088665,
+        "sigma_max": 1.088475,
+        "sigma_min": 0.253818,
+        "anisotropy_ratio": 4.288399,
+        "joint_principal_angle_deg": 0.9295,
+        "angular_deviation_from_P1_deg": 0.9295,
+        "angular_deviation_from_P2_deg": 59.0705
+      },
+      {
+        "g": 0.6,
+        "lam_perp": 0.25,
+        "loop_spectral_radius": 0.354658,
+        "sigma_max": 1.50237,
+        "sigma_min": 0.265354,
+        "anisotropy_ratio": 5.661749,
+        "joint_principal_angle_deg": 3.629,
+        "angular_deviation_from_P1_deg": 3.629,
+        "angular_deviation_from_P2_deg": 56.371
+      },
+      {
+        "g": 0.85,
+        "lam_perp": 0.25,
+        "loop_spectral_radius": 0.71178,
+        "sigma_max": 3.27254,
+        "sigma_min": 0.280992,
+        "anisotropy_ratio": 11.64637,
+        "joint_principal_angle_deg": 6.9976,
+        "angular_deviation_from_P1_deg": 6.9976,
+        "angular_deviation_from_P2_deg": 53.0024
+      },
+      {
+        "g": 0.95,
+        "lam_perp": 0.25,
+        "loop_spectral_radius": 0.889109,
+        "sigma_max": 8.401291,
+        "sigma_min": 0.288814,
+        "anisotropy_ratio": 29.088969,
+        "joint_principal_angle_deg": 8.5471,
+        "angular_deviation_from_P1_deg": 8.5471,
+        "angular_deviation_from_P2_deg": 51.4529
+      }
+    ],
+    "rigidity_to_chaos_scan_at_g_0_85": [
+      {
+        "g": 0.85,
+        "lam_perp": 0.0,
+        "loop_spectral_radius": 0.571921,
+        "sigma_max": 2.336018,
+        "sigma_min": 0.0,
+        "anisotropy_ratio": null,
+        "joint_principal_angle_deg": 0.0,
+        "angular_deviation_from_P1_deg": 0.0,
+        "angular_deviation_from_P2_deg": 60.0
+      },
+      {
+        "g": 0.85,
+        "lam_perp": 0.05,
+        "loop_spectral_radius": 0.604859,
+        "sigma_max": 2.486229,
+        "sigma_min": 0.051032,
+        "anisotropy_ratio": 48.719481,
+        "joint_principal_angle_deg": 1.373,
+        "angular_deviation_from_P1_deg": 1.373,
+        "angular_deviation_from_P2_deg": 58.627
+      },
+      {
+        "g": 0.85,
+        "lam_perp": 0.25,
+        "loop_spectral_radius": 0.71178,
+        "sigma_max": 3.27254,
+        "sigma_min": 0.280992,
+        "anisotropy_ratio": 11.64637,
+        "joint_principal_angle_deg": 6.9976,
+        "angular_deviation_from_P1_deg": 6.9976,
+        "angular_deviation_from_P2_deg": 53.0024
+      },
+      {
+        "g": 0.85,
+        "lam_perp": 0.6,
+        "loop_spectral_radius": 0.847043,
+        "sigma_max": 6.133648,
+        "sigma_min": 0.881609,
+        "anisotropy_ratio": 6.957337,
+        "joint_principal_angle_deg": 17.406,
+        "angular_deviation_from_P1_deg": 17.406,
+        "angular_deviation_from_P2_deg": 42.594
+      },
+      {
+        "g": 0.85,
+        "lam_perp": 1.0,
+        "loop_spectral_radius": 0.971326,
+        "sigma_max": 34.87511,
+        "sigma_min": 2.986289,
+        "anisotropy_ratio": 11.67841,
+        "joint_principal_angle_deg": 35.355,
+        "angular_deviation_from_P1_deg": 35.355,
+        "angular_deviation_from_P2_deg": 24.645
+      }
+    ]
+  },
+  "model_E_field_coherence_vs_dimension": {
+    "E1_integrable_loop_ratio": 1.0,
+    "E1_positive_potential_weights": [
+      1.0,
+      2.0,
+      1.0
+    ],
+    "E2_nonintegrable_loop_ratio": 8.0,
+    "E2_admits_constant_weight_scalar_potential": false,
+    "E2_heterogeneous_background_field_normalization": [
+      {
+        "b_vec": [
+          7.0,
+          7.0,
+          7.0
+        ],
+        "final_x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "field_normalized_mean": 1.0
+      },
+      {
+        "b_vec": [
+          8.5,
+          5.5,
+          7.0
+        ],
+        "final_x": [
+          1.642857,
+          0.571429,
+          0.785714
+        ],
+        "field_normalized_mean": 1.0
+      },
+      {
+        "b_vec": [
+          10.0,
+          4.0,
+          7.0
+        ],
+        "final_x": [
+          2.285714,
+          0.142857,
+          0.571429
+        ],
+        "field_normalized_mean": 1.0
+      }
+    ]
+  },
+  "model_F_boundary_decoupling_and_dissolution": {
+    "selective_boundary_arms": [
+      {
+        "mode": "no_boundary",
+        "u_regime1_end": 1.0,
+        "nonuniformity_regime1": 0.0,
+        "u_regime2_end": 1.0,
+        "nonuniformity_regime2": 0.0,
+        "final_rule_m": 0.0
+      },
+      {
+        "mode": "rigid_rule",
+        "u_regime1_end": 2.026706,
+        "nonuniformity_regime1": 1.026706,
+        "u_regime2_end": 0.417527,
+        "nonuniformity_regime2": -0.582473,
+        "final_rule_m": 0.8
+      },
+      {
+        "mode": "perceptual_decoupling",
+        "u_regime1_end": 2.315899,
+        "nonuniformity_regime1": 1.315899,
+        "u_regime2_end": 2.315896,
+        "nonuniformity_regime2": 1.315896,
+        "final_rule_m": -1.0
+      }
+    ],
+    "position_dissolution_response_diversity": {
+      "intact_pair_PA_PB": {
+        "weight_PA": 1.0,
+        "weight_PB": 1.0,
+        "regime1_function": 1.4,
+        "regime2_response_capacity": 1.05
+      },
+      "PB_dissolved_PA_compensated_for_R1": {
+        "weight_PA": 1.4,
+        "weight_PB": 0.0,
+        "regime1_function": 1.4,
+        "regime2_response_capacity": 0.07
+      }
+    }
+  }
+}
