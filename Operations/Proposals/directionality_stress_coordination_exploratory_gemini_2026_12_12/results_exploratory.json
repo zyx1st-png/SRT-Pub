@@ -1,0 +1,249 @@
+{
+  "metadata": {
+    "date": "2026-12-12",
+    "status": "exploratory_only",
+    "claim_mode": "candidate",
+    "canonical": false,
+    "r5_formal_verification": false,
+    "description": "Isolated standard-library exploratory calculations supporting Gemini's independent deepening research on primordial directionality, perception, Stress, and generative coordination (#1211 + #1212 + #1213)."
+  },
+  "model_g_directional_perception_and_stress_reduction": {
+    "prediction_error_norm": 0.0,
+    "initial_true_stress": 0.8,
+    "initial_angle_deg": 53.1301,
+    "path_a_ossified_final": {
+      "step": 25,
+      "phi_deg": 0.0,
+      "angle_to_expectation_deg": 53.1301,
+      "lambda_perp": 0.009158,
+      "true_stress": 0.8,
+      "perceived_stress": 0.007326
+    },
+    "path_b_mature_final": {
+      "step": 25,
+      "phi_deg": 52.4504,
+      "angle_to_expectation_deg": 0.6797,
+      "lambda_perp": 0.5,
+      "true_stress": 0.011863,
+      "perceived_stress": 0.005931
+    },
+    "path_a_checkpoints": [
+      {
+        "step": 0,
+        "phi_deg": 0.0,
+        "angle_to_expectation_deg": 53.1301,
+        "lambda_perp": 0.5,
+        "true_stress": 0.8,
+        "perceived_stress": 0.4
+      },
+      {
+        "step": 5,
+        "phi_deg": 0.0,
+        "angle_to_expectation_deg": 53.1301,
+        "lambda_perp": 0.224664,
+        "true_stress": 0.8,
+        "perceived_stress": 0.179732
+      },
+      {
+        "step": 12,
+        "phi_deg": 0.0,
+        "angle_to_expectation_deg": 53.1301,
+        "lambda_perp": 0.073303,
+        "true_stress": 0.8,
+        "perceived_stress": 0.058643
+      },
+      {
+        "step": 25,
+        "phi_deg": 0.0,
+        "angle_to_expectation_deg": 53.1301,
+        "lambda_perp": 0.009158,
+        "true_stress": 0.8,
+        "perceived_stress": 0.007326
+      }
+    ],
+    "path_b_checkpoints": [
+      {
+        "step": 0,
+        "phi_deg": 0.0,
+        "angle_to_expectation_deg": 53.1301,
+        "lambda_perp": 0.5,
+        "true_stress": 0.8,
+        "perceived_stress": 0.4
+      },
+      {
+        "step": 5,
+        "phi_deg": 30.9105,
+        "angle_to_expectation_deg": 22.2196,
+        "lambda_perp": 0.5,
+        "true_stress": 0.378158,
+        "perceived_stress": 0.189079
+      },
+      {
+        "step": 12,
+        "phi_deg": 46.5733,
+        "angle_to_expectation_deg": 6.5568,
+        "lambda_perp": 0.5,
+        "true_stress": 0.114188,
+        "perceived_stress": 0.057094
+      },
+      {
+        "step": 25,
+        "phi_deg": 52.4504,
+        "angle_to_expectation_deg": 0.6797,
+        "lambda_perp": 0.5,
+        "true_stress": 0.011863,
+        "perceived_stress": 0.005931
+      }
+    ]
+  },
+  "model_h_frustrated_sheaf_handshake_and_lifting": {
+    "frustrated_1d_H_minus_1": {
+      "holonomy": -1.0,
+      "min_eigenvalue": 0.078215,
+      "min_stress_energy_unit_norm": 0.039107,
+      "optimal_state": [
+        0.091892,
+        0.305125,
+        0.947868
+      ]
+    },
+    "closed_suppression_sever_e31": {
+      "perceived_stress_on_kept_edges": 0.0,
+      "true_stress_including_suppressed_edge": 0.04878,
+      "state": [
+        0.156174,
+        0.312348,
+        0.937043
+      ]
+    },
+    "handshake_retuning_H_plus_1": {
+      "holonomy": 1.0,
+      "min_eigenvalue": -0.0,
+      "min_stress_energy_unit_norm": 0.0,
+      "global_common_section": [
+        0.156174,
+        0.312348,
+        0.937043
+      ]
+    },
+    "non_commutative_bundle_lift_2d": {
+      "holonomy_2d_matrix": [
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "holonomy_trace": 0.0,
+      "holonomy_det": -1.0,
+      "min_eigenvalue_power_iter": 0.0,
+      "min_stress_energy_power_iter": 0.0,
+      "exact_analytical_section_stress_energy": 0.0,
+      "lifted_global_section_x1z1_x2z2_x3z3": [
+        0.258199,
+        0.516398,
+        0.258199,
+        0.516398,
+        0.258199,
+        0.516398
+      ]
+    }
+  },
+  "model_i_aging_decoupling_and_empowerment_sweep": {
+    "part1_aging_stress_decoupling": [
+      {
+        "regime": "mature_low_stress_high_responsiveness",
+        "initial_chronic_burden_B": 0.1,
+        "responsiveness_R": 0.9,
+        "peak_adaptive_action": 0.7451,
+        "post_pulse_residual_stress_t15": 0.0001,
+        "final_chronic_burden_B_t25": 0.0092
+      },
+      {
+        "regime": "senescent_high_chronic_burden_low_responsiveness",
+        "initial_chronic_burden_B": 0.8,
+        "responsiveness_R": 0.15,
+        "peak_adaptive_action": 0.3072,
+        "post_pulse_residual_stress_t15": 0.2805,
+        "final_chronic_burden_B_t25": 2.0762
+      },
+      {
+        "regime": "closed_ossified_low_initial_burden_low_responsiveness",
+        "initial_chronic_burden_B": 0.1,
+        "responsiveness_R": 0.15,
+        "peak_adaptive_action": 0.3072,
+        "post_pulse_residual_stress_t15": 0.2805,
+        "final_chronic_burden_B_t25": 1.6776
+      }
+    ],
+    "part2_empowerment_allocation_sweep": [
+      {
+        "alpha_open": 0.0,
+        "per_open_branch_budget": 0.0,
+        "current_scaffold_coherence": 1.0,
+        "unlocked_new_landscape_capacity": 0.0,
+        "combined_generative_score": 1.0,
+        "regime_note": "closed_lock_in"
+      },
+      {
+        "alpha_open": 0.1,
+        "per_open_branch_budget": 0.025,
+        "current_scaffold_coherence": 0.9289,
+        "unlocked_new_landscape_capacity": 0.0,
+        "combined_generative_score": 0.9289,
+        "regime_note": "subthreshold_openness"
+      },
+      {
+        "alpha_open": 0.24,
+        "per_open_branch_budget": 0.06,
+        "current_scaffold_coherence": 0.8252,
+        "unlocked_new_landscape_capacity": 0.0,
+        "combined_generative_score": 0.8252,
+        "regime_note": "subthreshold_openness"
+      },
+      {
+        "alpha_open": 0.35,
+        "per_open_branch_budget": 0.0875,
+        "current_scaffold_coherence": 0.7397,
+        "unlocked_new_landscape_capacity": 0.3737,
+        "combined_generative_score": 1.1133,
+        "regime_note": "balanced_focus_and_openness"
+      },
+      {
+        "alpha_open": 0.5,
+        "per_open_branch_budget": 0.125,
+        "current_scaffold_coherence": 0.6156,
+        "unlocked_new_landscape_capacity": 0.6999,
+        "combined_generative_score": 1.3155,
+        "regime_note": "balanced_focus_and_openness"
+      },
+      {
+        "alpha_open": 0.75,
+        "per_open_branch_budget": 0.1875,
+        "current_scaffold_coherence": 0.3789,
+        "unlocked_new_landscape_capacity": 0.8659,
+        "combined_generative_score": 1.2448,
+        "regime_note": "balanced_focus_and_openness"
+      },
+      {
+        "alpha_open": 0.95,
+        "per_open_branch_budget": 0.2375,
+        "current_scaffold_coherence": 0.1228,
+        "unlocked_new_landscape_capacity": 0.5846,
+        "combined_generative_score": 0.7075,
+        "regime_note": "focus_collapse"
+      },
+      {
+        "alpha_open": 1.0,
+        "per_open_branch_budget": 0.25,
+        "current_scaffold_coherence": 0.0,
+        "unlocked_new_landscape_capacity": 0.0,
+        "combined_generative_score": 0.0,
+        "regime_note": "focus_collapse"
+      }
+    ]
+  }
+}
