@@ -25,6 +25,14 @@ baseline_commit: 3400d1ff78673ac5ac15349b96ee3723f1004135
 
 **给第九、十节的补充建议。** 追问赋权时，还要问某处能否辨认并替换那些塑造了自身判断的条件。暂时感到轻松或新安排产生更多选项，均不足以裁定这一替换符合原初方向。作者说到具体位置上的相悖，不能由此直接推论某一存在应整体消失，或把局部排除解释成神性的要求。
 
+## 对照 R4 已有论述（12 月 16 日评议后补记，Codex）
+
+先对读[作者改判及未答问题](Author.md)第 3–5 节与 [One Formation](../../../Core_Law/SRT_One_Formation.md)。以第二版第九节的排序与分类为例，旧排序退出后，旧分类仍可能决定谁有资格进入比较。只查排序规则，会把仍在组织选择的条件误记为已经退出。
+
+- **第五节，历史与潜藏。** 按 §2.1(3) 分别查旧分类还在组织哪些差异的比对、维持哪些垂直结构。旧表留在档案里、仍能被调回、仍在筛选当下的参与者，三者要分别举证。
+- **第六节，延续与替代。** 依 §2.1b 追问哪些局部表现受到压缩，哪些能力得以保留，整体获得了什么能力，又怎样改变局部的比对尺度。若后来者还能协调行动，却已能自行改变分类，须查明旧分类在哪些位置失去作用。按 §2.5 分别追踪实际再构成路径与各位置辨认延续的条件。能力延续本身不足以确定同一性。
+- **第九、十节，赋权与损失。** 锁定和寄生性共依存也能长期稳定。沿 §2.1b 分开看退隐是否发生、组织能否持续、后果能否回流并容许再选择、安排是否正当。尤其要问被旧分类排除的位置能否使其损失进入下一次比对。即使替代成功，那些再也无法实现的选择仍须单独说明。
+
 ## 新会话怎样继续
 
 建议从“辨认偏离的能力本身已经由旧脚手架塑造，偏离怎样第一次被感到”展开。保留作者自由改变题目的空间。可比较三种可能的发现过程，包括具身位置自身的牵引、不同位置带来的差异、旧结构意外促成的新能力。也要检验旧结构将自身的偏向误认成原初方向的情形。这些是模型候选，未预设 Stress 必先出现，也未预设原初选择本身就是一个感知主体。
@@ -33,7 +41,7 @@ baseline_commit: 3400d1ff78673ac5ac15349b96ee3723f1004135
 
 ## 按需要回读
 
-- [上一轮复盘与第二次重构 #1224](https://github.com/zyx1st-png/SRT-Pub/pull/1224) 与本 PR 分开。作者源再看 [D-C 总表](../../../01_Source_Intuition/SRT_DC_PRIMORDIAL_DIALOGUE_DIRECTION_2026-11-30.md)、[第十轮 #1222](https://github.com/zyx1st-png/SRT-Pub/pull/1222) 和 [八轮研究 #1223](https://github.com/zyx1st-png/SRT-Pub/pull/1223)。后续读取应核对合并状态。
-- [Codex 独立稿](SRT-R4-Codex-Independent.md)、[Gemini 读记与修订](SRT-R4-Gemini-Record.md)、[交叉汇总](SRT-R4-Synthesis.md)和[按章节优化候选](SRT-R4-Candidate.md)。Gemini 文件由 Codex 根据实际会话摘述。
-- [第一版整体稿](SRT-R4-Whole.md)、[反向评议与审读页](SRT-R4-Decision.md)、[流动与通路模型笔记](SRT-R4-Review-Notes.md)、[第二版整体稿](SRT-R4-Whole-v2.md)。审读页的作者问题已有后续回应。
-- [R5 阶段一存档复核](SRT-R5-Readback.md)和[衔接设计](SRT-R5-Next.md)。前者只读既有结果，后者尚未执行。
+- [上一轮复盘与第二次重构 #1224](https://github.com/zyx1st-png/SRT-Pub/pull/1224) 与本 PR 分开。作者源再看 [D-C 总表](../../../01_Source_Intuition/SRT_DC_PRIMORDIAL_DIALOGUE_DIRECTION_2026-11-30.md)、[第十轮 #1222](https://github.com/zyx1st-png/SRT-Pub/pull/1222) 和 [八轮研究 #1223](https://github.com/zyx1st-png/SRT-Pub/pull/1223)。评议时三项均未合并。可对照当时的快照 [#1222](https://github.com/zyx1st-png/SRT-Pub/tree/b3254ac645c54dbf84204ba142c94d459eb15b0b)、[#1223](https://github.com/zyx1st-png/SRT-Pub/tree/7de4fb1e6275cc74df7aff880f7fd48cd91b4220)、[#1224](https://github.com/zyx1st-png/SRT-Pub/tree/63f9074765396bde49059905c4b30c0e00088656)，后续读取应核对合并状态。
+- [Codex 独立稿](SRT-R4-Codex-Independent.md)、[Gemini 读记与修订](SRT-R4-Gemini-Record.md)、[交叉汇总](SRT-R4-Synthesis.md)和[按章节优化候选](SRT-R4-Candidate.md)。12 月 15 日的 Gemini 独立研究和对第一版的回应均由 Codex 据会话摘述。本次在本地研究文件中未找到可逐字核对的同期独立稿。12 月 16 日对 PR 的评议另属后续审读。
+- [第一版整体稿](SRT-R4-Whole.md)、[反向评议与审读页](SRT-R4-Decision.md)、[流动与通路模型笔记](SRT-R4-Review-Notes.md)、[第二版整体稿](SRT-R4-Whole-v2.md)。两版对读可先看第二、三、四、九、十节的变化。审读页的作者问题已有后续回应。
+- [R5 阶段一存档复核](SRT-R5-Readback.md)和[衔接设计](SRT-R5-Next.md)。前者只读既有结果，后者尚未执行。排课设计可比较既有参与者如何分担协调成本。它预设了参与者和反馈渠道，无法回答最初的位置怎样分化，或旧分类下无从表达的差异如何第一次被察觉。
