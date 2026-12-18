@@ -77,6 +77,20 @@ def replay():
         g = fire(g, 12, x)
     assert len(g) == 42 and len(table(g, 12)) == 66
     h = fire(g, 12, 10)
+    # Same graph, first-come shortest paths, no rerouting of a prior reservation.
+    def serve(order):
+        available = h.copy()
+        delivered = []
+        for source in order:
+            choices = paths(available, source, 9)
+            if choices:
+                available.difference_update(min(choices, key=len))
+                delivered.append(source)
+        return delivered
+
+    assert serve([11, 10]) == [11, 10]
+    assert serve([10, 11]) == [10]
+    print("delivered by order:", serve([11, 10]), serve([10, 11]))
     for state in [g, h, h - {(8, 10)}, g | {(8, 10)}, fire(g, 12, 7)]:
         assert len(table(state, 12)) == 66
         print(len(state), robust(state, 10, 9), robust(state, 11, 9),
