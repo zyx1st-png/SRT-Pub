@@ -1,0 +1,293 @@
+{
+  "baseline_commit": "d8c678d95d21ca2e988abff4585ce246dfc1b431",
+  "model_1_medgs_res": {
+    "analytical_fixed_points": {
+      "s_yield": 0.555526,
+      "s_star": 1.147341
+    },
+    "control_1_old_repetition": {
+      "max_abs_s": 0.24,
+      "settled_s": -0.008448,
+      "R_a": "p",
+      "R_b": "p",
+      "split": false
+    },
+    "control_2_external_lever": {
+      "split_while_forced": true,
+      "split_after_removal": false
+    },
+    "same_rule_trajectories": {
+      "dissipation_failure_settled_s": 0.000146,
+      "dissipation_failure_split": false,
+      "endogenous_success_traj": [
+        0.0,
+        0.24,
+        0.4504,
+        0.668,
+        0.9442
+      ],
+      "endogenous_success_settled_s": 1.147341,
+      "endogenous_success_R_a": "q",
+      "endogenous_success_R_b": "0",
+      "unseen_transfer_R_d": "q",
+      "unseen_transfer_R_e": "0",
+      "jamming_failure_s": 1.55,
+      "jamming_failure_R_a": "q",
+      "jamming_failure_R_b": "q",
+      "jamming_recollapsed": true
+    },
+    "control_3_vs_4_feedback": {
+      "no_feedback_final_p_a": 0.5,
+      "no_feedback_q_count": 18,
+      "with_feedback_final_p_a": 0.9,
+      "with_feedback_q_count": 27
+    },
+    "control_5_second_split_partial_order": {
+      "pre_R_A": [
+        "P_base"
+      ],
+      "pre_R_B": [
+        "P_base"
+      ],
+      "pre_R_C": [
+        "P_base",
+        "P_high"
+      ],
+      "post_R_A": [
+        "P_base",
+        "P_side"
+      ],
+      "post_R_B": [],
+      "post_R_C": [
+        "P_base",
+        "P_high"
+      ],
+      "prior_total_order_broken_to_incomparable": true
+    },
+    "control_6_dual_path_nucleation": {
+      "n_trials": 500,
+      "crisis_free_nucleation_rate": 0.854,
+      "crisis_free_symmetry_pos_vs_neg": [
+        198,
+        229
+      ],
+      "slow_no_rebound_rate": 0.0,
+      "frustration_rebound_rate": 0.952
+    }
+  },
+  "model_2_medgs_fold": {
+    "single_beat_max_open_edges": 2,
+    "analytical_thresholds": {
+      "theta_pass": 0.5,
+      "k_shutdown": 3,
+      "lam_c_fold_onset": 0.5,
+      "lam_lock_jamming": 0.206299
+    },
+    "failed_construction_reciprocal_glass": {
+      "final_state": [
+        0,
+        0,
+        1
+      ],
+      "joint_passes": 0,
+      "frozen": true
+    },
+    "failed_construction_uniform_no_self_start": {
+      "initial_state": [
+        0,
+        0,
+        0
+      ],
+      "final_state": [
+        0,
+        0,
+        0
+      ],
+      "self_started": false
+    },
+    "non_commutativity_proof": {
+      "g_flip_then_decay": [
+        1.0,
+        0.52,
+        1.0
+      ],
+      "g_decay_then_flip": [
+        0.13,
+        1.0,
+        1.0
+      ],
+      "commutator_l2_norm": 0.9936
+    },
+    "three_phase_scan": [
+      {
+        "lambda": 0.8,
+        "joint_open_steps_after_burnin": 0,
+        "max_gate_after_K_uniform": 0.008,
+        "can_shutdown_uniform": true,
+        "phase": "missed_coordination"
+      },
+      {
+        "lambda": 0.6,
+        "joint_open_steps_after_burnin": 0,
+        "max_gate_after_K_uniform": 0.064,
+        "can_shutdown_uniform": true,
+        "phase": "missed_coordination"
+      },
+      {
+        "lambda": 0.45,
+        "joint_open_steps_after_burnin": 18,
+        "max_gate_after_K_uniform": 0.1664,
+        "can_shutdown_uniform": true,
+        "phase": "living_cross_beat_fold"
+      },
+      {
+        "lambda": 0.35,
+        "joint_open_steps_after_burnin": 18,
+        "max_gate_after_K_uniform": 0.2746,
+        "can_shutdown_uniform": true,
+        "phase": "living_cross_beat_fold"
+      },
+      {
+        "lambda": 0.25,
+        "joint_open_steps_after_burnin": 18,
+        "max_gate_after_K_uniform": 0.4219,
+        "can_shutdown_uniform": true,
+        "phase": "living_cross_beat_fold"
+      },
+      {
+        "lambda": 0.15,
+        "joint_open_steps_after_burnin": 18,
+        "max_gate_after_K_uniform": 0.6141,
+        "can_shutdown_uniform": false,
+        "phase": "jammed_lock_in"
+      },
+      {
+        "lambda": 0.05,
+        "joint_open_steps_after_burnin": 18,
+        "max_gate_after_K_uniform": 0.8574,
+        "can_shutdown_uniform": false,
+        "phase": "jammed_lock_in"
+      }
+    ],
+    "endogenous_adaptive_trajectories": {
+      "living_fold_bounded": {
+        "wear_floor": 0.32,
+        "final_lambdas": [
+          0.32,
+          0.32,
+          0.32
+        ],
+        "first_joint_passage_step": 19,
+        "total_joint_steps": 21,
+        "can_shutdown_uniform": true
+      },
+      "jammed_lock_unbounded": {
+        "wear_floor": 0.05,
+        "final_lambdas": [
+          0.19,
+          0.23,
+          0.19
+        ],
+        "first_joint_passage_step": 19,
+        "total_joint_steps": 21,
+        "can_shutdown_uniform": false
+      }
+    }
+  },
+  "model_3_medgs_order": {
+    "regimes": {
+      "suppressive": {
+        "regime": "suppressive",
+        "params": {
+          "eta_res": 0.0,
+          "kappa_ret": 0.0,
+          "rho_rev": 0.0,
+          "victim_exit_replace": false,
+          "agile_gain": 1.0
+        },
+        "pre_shift_mean_tangential_pull": 1.0,
+        "post_shift_late_tangential_pull": 0.342,
+        "post_shift_late_real_normal_stress": 0.9397,
+        "post_shift_late_reported_stress": 0.0,
+        "final_scaffold_angle_deg": 0.0,
+        "target_env_angle_deg": 70.0,
+        "victim_exits": 0
+      },
+      "parasitic_hyper_agile": {
+        "regime": "parasitic_hyper_agile_with_exit",
+        "params": {
+          "eta_res": 0.0,
+          "kappa_ret": 0.3,
+          "rho_rev": 0.0,
+          "victim_exit_replace": true,
+          "agile_gain": 1.25
+        },
+        "pre_shift_mean_tangential_pull": 1.25,
+        "post_shift_late_tangential_pull": 0.4275,
+        "post_shift_late_real_normal_stress": 0.9397,
+        "post_shift_late_reported_stress": 0.0,
+        "final_scaffold_angle_deg": 0.0,
+        "target_env_angle_deg": 70.0,
+        "victim_exits": 300
+      },
+      "symbiotic": {
+        "regime": "symbiotic_fixed_scale",
+        "params": {
+          "eta_res": 0.4,
+          "kappa_ret": 0.8,
+          "rho_rev": 0.0,
+          "victim_exit_replace": false,
+          "agile_gain": 1.05
+        },
+        "pre_shift_mean_tangential_pull": 0.9996,
+        "post_shift_late_tangential_pull": 0.3419,
+        "post_shift_late_real_normal_stress": 0.9397,
+        "post_shift_late_reported_stress": 1.2529,
+        "final_scaffold_angle_deg": 0.0,
+        "target_env_angle_deg": 70.0,
+        "victim_exits": 0
+      },
+      "genuine_co_generation": {
+        "regime": "genuine_co_generation",
+        "params": {
+          "eta_res": 0.8,
+          "kappa_ret": 0.9,
+          "rho_rev": 0.8,
+          "victim_exit_replace": false,
+          "agile_gain": 1.05
+        },
+        "pre_shift_mean_tangential_pull": 0.9492,
+        "post_shift_late_tangential_pull": 0.9492,
+        "post_shift_late_real_normal_stress": 0.0084,
+        "post_shift_late_reported_stress": 0.0127,
+        "final_scaffold_angle_deg": 70.48,
+        "target_env_angle_deg": 70.0,
+        "victim_exits": 0
+      },
+      "counterfactual_zero_residue_fails": {
+        "regime": "counterfactual_high_rev_but_zero_residue",
+        "params": {
+          "eta_res": 0.0,
+          "kappa_ret": 0.9,
+          "rho_rev": 0.8,
+          "victim_exit_replace": false,
+          "agile_gain": 1.05
+        },
+        "pre_shift_mean_tangential_pull": 1.05,
+        "post_shift_late_tangential_pull": 0.3591,
+        "post_shift_late_real_normal_stress": 0.9397,
+        "post_shift_late_reported_stress": 1.4095,
+        "final_scaffold_angle_deg": 0.0,
+        "target_env_angle_deg": 70.0,
+        "victim_exits": 0
+      }
+    },
+    "dual_mode_alignment_check": {
+      "calm_opportunity_cost_confirmed": true,
+      "silent_lock_in_via_victim_exit_confirmed": true,
+      "mature_low_stress_high_pull_confirmed": true,
+      "residue_necessity_for_scale_revision_confirmed": true
+    }
+  },
+  "all_assertions_passed": true
+}
