@@ -3,7 +3,7 @@ id: SRT-R4-SYNTHESIS-20261216-README
 type: proposal
 status: draft
 date: 2026-12-16
-updated: 2026-12-17
+updated: 2026-12-18
 layer: operations
 epistemic_layer: os
 claim_mode: candidate
@@ -14,6 +14,10 @@ baseline_commit: 3400d1ff78673ac5ac15349b96ee3723f1004135
 ---
 
 # R4 整体研究与新会话交接
+
+## 12 月 18 日 · 新旧理论审计与下一轮研究
+
+从[新旧理论审计与重构问题清单](Theory-Audit.md)进入。以 #1228 合入后的主线为基线，先检验原本等效的作用如何获得新差别、谁能利用这一差别改变后续接触。三个研究方向分别追查原初生成、内生扩维和共同生成。清单中的处置建议待检验，正式执行焦点仍见 [STATUS](../../../STATUS.md)。以下交接记录保留各自写作时的语境。
 
 ## 12 月 18 日 · 错过与持续生成
 
