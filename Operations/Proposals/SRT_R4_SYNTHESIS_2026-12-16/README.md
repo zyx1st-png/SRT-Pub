@@ -23,6 +23,10 @@ baseline_commit: 3400d1ff78673ac5ac15349b96ee3723f1004135
 
 [错过之后，什么还在起作用？](Missed-Coordination.md)从三角受挫和两拍通行追问压力如何重生。另见[作者回应与 Neon 交叉记录](Missed-Exchange.md)。
 
+## 12 月 18 日 · 受阻、重选与接替
+
+[第三轮独立研究](Contact-Round3.md)比较受阻何时能改变仍可撤回的选择，并检查双方都已成功时还有什么变化无法从失败报告看出。附[有限复算](contact_round3_check.py)。共同完成不单独证明共同修订能力。
+
 ## 第三版之后 · 维度与选择能力
 
 [新维度怎样形成](Dimension-Genesis.md)用后来作用检验先前的等效与次序，追问维度与选择能力能否同时生成。另见[两份独立稿与交叉评议](Dimension-Exchange.md)。本轮仍为研究候选。
