@@ -15,6 +15,10 @@ baseline_commit: 3400d1ff78673ac5ac15349b96ee3723f1004135
 
 # R4 整体研究与新会话交接
 
+## 12 月 18 日 · 错过与持续生成
+
+[错过之后，什么还在起作用？](Missed-Coordination.md)从三角受挫和两拍通行追问压力如何重生。另见[作者回应与 Neon 交叉记录](Missed-Exchange.md)。
+
 ## 第三版之后 · 维度与选择能力
 
 [新维度怎样形成](Dimension-Genesis.md)用后来作用检验先前的等效与次序，追问维度与选择能力能否同时生成。另见[两份独立稿与交叉评议](Dimension-Exchange.md)。本轮仍为研究候选。
