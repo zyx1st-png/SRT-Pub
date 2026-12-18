@@ -1,3 +1,18 @@
+---
+id: SRT-V2-DIRECTION1-EXTENSION-VERTICAL-GENESIS-GEMINI-20261212
+type: research_memo
+status: draft
+canonical: false
+ai_do_not_use_for_definition: true
+layer: operations
+epistemic_layer: os
+claim_mode: candidate
+created: 2026-12-12
+updated: 2026-12-18
+baseline_commit: 3400d1ff78673ac5ac15349b96ee3723f1004135
+tags: [SRT-V2, Gemini, VerticalGenesis]
+---
+
 # SRT V2 独立专题研究（方向一）：无预设个体的连续广延、垂直结构生成与共同维度起源
 
 - **研究定位**：Gemini 独立 V2 理论推进（方向一），回应 Codex 第一轮反向交叉挑战与本体底层三问
