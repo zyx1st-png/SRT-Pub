@@ -3,7 +3,7 @@ id: SRT-DC-PRIMORDIAL-DIALOGUE-DIRECTION-20261130
 type: source_intuition
 status: active
 date: 2026-11-30
-updated: 2026-12-13
+updated: 2026-12-20
 layer: source_intuition
 epistemic_layer: author
 claim_mode: author_source
@@ -83,6 +83,8 @@ tags: [DC, PrimordialDialogue, Direction, OpenExcavation, SourceIntuition, Autho
 ---
 
 ## 五、已沉淀的 `D-C` 系列逐字作者源记录
+
+[ChatGPT 第十三轮（Codex）](./SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND13_2026-12-20.md) · [分析与两份接续提示](../Operations/Proposals/SRT_R4_DC13_2026-12-20/Handoff.md)。选择能力与生成性一体、中央协调、无压力选择与维系。最后一问未答。第十一、十二轮见 [#1234](https://github.com/zyx1st-png/SRT-Pub/pull/1234)、[#1238](https://github.com/zyx1st-png/SRT-Pub/pull/1238)，合并状态以 GitHub 为准。
 
 | 轮次 | 文件 | 合并状态 | 核心触及主题（非最终定论） |
 |---|---|---|---|
