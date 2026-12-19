@@ -1,0 +1,71 @@
+{
+  "baseline_commit": "d8c678d95d21ca2e988abff4585ce246dfc1b431",
+  "model_m_p2_anti_smuggling_frozen_control": {
+    "linear_b16_acc": 0.5,
+    "frozen_random_100_seeds": {
+      "xor4_rank4_count": 96,
+      "xor4_exact100_count": 46,
+      "state16_mean_acc": 0.6025,
+      "state16_exact100_rate": 0.04,
+      "ood_ring_bal_acc": 0.5175,
+      "ood_ring_sep_gap": 0.0007
+    },
+    "trained_mediator_20_seeds": {
+      "direct_acc": 0.825,
+      "readout_acc": 0.9812,
+      "ood_ring_bal_acc": 0.925,
+      "ood_ring_sep_gap": 0.7834,
+      "w_rel_norm": 12.8714,
+      "w_dist_norm": 0.386
+    },
+    "shuffled_feedback_20_seeds": {
+      "direct_acc": 0.4906,
+      "readout_acc": 0.5344,
+      "ood_ring_bal_acc": 0.7,
+      "ood_ring_sep_gap": 0.0172
+    }
+  },
+  "model_m_p4_centralization_monopoly_ablation": {
+    "R1_decentralized": {
+      "mean_sync_err_late": 0.2731,
+      "joint_motif_adapt_late": 0.2009,
+      "locus0_expr_final": 0.3201,
+      "others_expr_final": 0.1999
+    },
+    "R2_monopolistic_central": {
+      "mean_sync_err_late": 0.1642,
+      "joint_motif_adapt_late": 0.0,
+      "locus0_expr_final": 0.0,
+      "others_expr_final": 0.0
+    },
+    "R3_empowering_central": {
+      "mean_sync_err_late": 0.1642,
+      "joint_motif_adapt_late": 0.85,
+      "locus0_expr_final": 0.85,
+      "others_expr_final": 0.85
+    },
+    "R4a_crude_removal_at_t30": {
+      "mean_sync_err_late": 0.3402,
+      "joint_motif_adapt_late": 0.6144,
+      "locus0_expr_final": 0.3953,
+      "others_expr_final": 0.6301
+    },
+    "R4b_carrier_replace_no_monopoly": {
+      "mean_sync_err_late": 0.1642,
+      "joint_motif_adapt_late": 0.85,
+      "locus0_expr_final": 0.85,
+      "others_expr_final": 0.85
+    }
+  },
+  "model_m_p6_homologous_nonconvex_conflict": {
+    "sigma0_compromise_0_0": -2.0,
+    "sigma0_head_on_clash": -0.75,
+    "sigma0_one_yields": 0.0,
+    "sigma1_created_mediator": 0.6,
+    "mediator_threshold_m_star": 0.528,
+    "min_creation_steps_t_cross": 11,
+    "short_window_dt6_max_u": -0.3135,
+    "long_window_dt20_max_u": 0.6
+  },
+  "all_assertions_passed": true
+}
