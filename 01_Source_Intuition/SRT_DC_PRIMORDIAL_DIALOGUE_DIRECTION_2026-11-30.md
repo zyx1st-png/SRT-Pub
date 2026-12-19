@@ -3,7 +3,7 @@ id: SRT-DC-PRIMORDIAL-DIALOGUE-DIRECTION-20261130
 type: source_intuition
 status: active
 date: 2026-11-30
-updated: 2026-12-13
+updated: 2026-12-19
 layer: source_intuition
 epistemic_layer: author
 claim_mode: author_source
@@ -41,6 +41,8 @@ tags: [DC, PrimordialDialogue, Direction, OpenExcavation, SourceIntuition, Autho
 ---
 
 # `D-C` 原初理论对话系列：工作定位与开放挖掘方向（2026-11-30）
+
+[第十二轮作者原话与问题语境](./SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND12_2026-12-19.md) · [Whole v4 候选与交叉检验](../Operations/Proposals/SRT_R4_WHOLE_V4_2026-12-19/SRT-R4-Whole-v4.md)（独立研究入口，未变更正式定义）
 
 > **轻量工作定向说明（非新治理层、非 canonical 定义源）**：本文件供后续会话快速读取，明确 `D-C` 原初理论对话及后续系列对话的定位、挖掘方式、存真口径与外流路径。本文件不改变 `STATUS.md`（`CURRENT NEXT = R5-01A`）、不触碰任何 canonical 文件、不新增繁重治理体系、不解除任何既有 `HOLD`。
 
