@@ -1,0 +1,298 @@
+{
+  "baseline_commit": "d8c678d95d21ca2e988abff4585ce246dfc1b431",
+  "pinned_prs": {
+    "PR_1230": "6b7315536be31ab5d29100e6ce4e5d8739b44736",
+    "PR_1231": "b1f480dce2ad07b7a7e516a6e71bc0ce010feb08",
+    "PR_1232": "f75937c68c0edf69dc258b6c76457ba5740a36c2",
+    "PR_1233": "c6130a5fab95654849762e523841682da1d64d18",
+    "PR_1234": "679e275df3e36af87789265b6750a4b45d73f101"
+  },
+  "counter_probes": {
+    "CP1_model3_eta_sense_vs_carry_and_frontline_fix": {
+      "loud_stationary_both": {
+        "primary_seed_angle": 70.48,
+        "min_angle_101": 69.07,
+        "max_angle_101": 71.87,
+        "primary_exits": 0
+      },
+      "loud_stationary_no_carry_confirms_1234": {
+        "primary_seed_angle": 66.09,
+        "min_angle_101": 65.74,
+        "max_angle_101": 67.39,
+        "primary_exits": 0
+      },
+      "subthreshold_latent_both_succeeds": {
+        "primary_seed_angle": 41.56,
+        "min_angle_101": 40.69,
+        "max_angle_101": 44.59,
+        "primary_exits": 0
+      },
+      "subthreshold_latent_no_carry_fails": {
+        "primary_seed_angle": 0.0,
+        "min_angle_101": 0.0,
+        "max_angle_101": 0.0,
+        "primary_exits": 0
+      },
+      "subthreshold_latent_no_sense_fails": {
+        "primary_seed_angle": 0.0,
+        "min_angle_101": 0.0,
+        "max_angle_101": 0.0,
+        "primary_exits": 0
+      },
+      "frontline_only_base_no_exit": {
+        "primary_seed_angle": 70.67,
+        "min_angle_101": 67.38,
+        "max_angle_101": 71.19,
+        "primary_exits": 0
+      },
+      "frontline_only_keep_burden_fails_without_direction": {
+        "primary_seed_angle": 0.0,
+        "min_angle_101": 0.0,
+        "max_angle_101": 0.0,
+        "primary_exits": 300
+      },
+      "frontline_only_keep_residue_fails_without_pressure": {
+        "primary_seed_angle": 0.0,
+        "min_angle_101": 0.0,
+        "max_angle_101": 0.0,
+        "primary_exits": 300
+      }
+    },
+    "CP2_model1_endogenous_second_split": {
+      "stage1_settled_s_r": [
+        1.147341,
+        0.0
+      ],
+      "stage2_endogenous_settled_s_r": [
+        1.147341,
+        1.147341
+      ],
+      "probe_family_fixed_throughout": true,
+      "pre_sets": {
+        "A": [
+          "P_base"
+        ],
+        "B": [
+          "P_base"
+        ],
+        "C": [
+          "P_base",
+          "P_high"
+        ]
+      },
+      "post_sets": {
+        "A": [
+          "P_base",
+          "P_side"
+        ],
+        "B": [],
+        "C": [
+          "P_base",
+          "P_high"
+        ]
+      },
+      "partial_order_rupture_endogenous": true
+    },
+    "CP3_yinyang_capacity_breaks_1230_saturation": {
+      "pr1230_pure_yang_sweep1": {
+        "edges": 66,
+        "cuts": 0
+      },
+      "yinyang_finite_capacity_k4": [
+        {
+          "sweep": 1,
+          "edges": 19,
+          "cuts": 342
+        },
+        {
+          "sweep": 5,
+          "edges": 21,
+          "cuts": 338
+        },
+        {
+          "sweep": 20,
+          "edges": 21,
+          "cuts": 338
+        },
+        {
+          "sweep": 50,
+          "edges": 21,
+          "cuts": 338
+        }
+      ],
+      "avoids_k12_saturation_collapse": true
+    }
+  },
+  "model_4_bym_vertical": {
+    "living_cogenerative": {
+      "mode": "living_cogenerative",
+      "e0_mean_macro_Y": 0.6912,
+      "e0_latent_sites_upward_pressure": 0.0,
+      "e1_peak_upward_pressure": 0.5682,
+      "e1_late_macro_flux": 0.6896,
+      "e2_late_macro_flux": null,
+      "final_macro_Y": 0.6907,
+      "final_Theta_rad": 1.1579,
+      "alive_sites_count": 6,
+      "site5_final_y_z": [
+        0.6934,
+        0.6085
+      ],
+      "sever_trace": null
+    },
+    "dispersed_non_vertical": {
+      "mode": "dispersed_non_vertical",
+      "e0_mean_macro_Y": 0.0634,
+      "e0_latent_sites_upward_pressure": 0.0,
+      "e1_peak_upward_pressure": 0.5282,
+      "e1_late_macro_flux": 0.042,
+      "e2_late_macro_flux": null,
+      "final_macro_Y": 0.044,
+      "final_Theta_rad": 0.9014,
+      "alive_sites_count": 6,
+      "site5_final_y_z": [
+        0.6114,
+        0.5626
+      ],
+      "sever_trace": null
+    },
+    "suppressive_ossified": {
+      "mode": "suppressive_ossified",
+      "e0_mean_macro_Y": 0.6856,
+      "e0_latent_sites_upward_pressure": 0.0,
+      "e1_peak_upward_pressure": 0.5365,
+      "e1_late_macro_flux": 0.2461,
+      "e2_late_macro_flux": null,
+      "final_macro_Y": 0.6789,
+      "final_Theta_rad": 0.0,
+      "alive_sites_count": 6,
+      "site5_final_y_z": [
+        0.6426,
+        0.5744
+      ],
+      "sever_trace": null
+    },
+    "yin_attachment_sever_test": {
+      "site0_final_y": 0.0,
+      "site0_final_z": 0.00033
+    },
+    "homologous_conflict_E0_E1_E2": {
+      "self_first_rigid": {
+        "mode": "conflict_self_first",
+        "e0_mean_macro_Y": 0.6912,
+        "e0_latent_sites_upward_pressure": 0.0,
+        "e1_peak_upward_pressure": 0.5682,
+        "e1_late_macro_flux": 0.3989,
+        "e2_late_macro_flux": 0.0,
+        "final_macro_Y": 0.6882,
+        "final_Theta_rad": 0.3926,
+        "alive_sites_count": 6,
+        "site5_final_y_z": [
+          0.6562,
+          0.5796
+        ],
+        "sever_trace": null
+      },
+      "whole_first_sacrifice_blind_in_E2": {
+        "mode": "conflict_whole_first_sacrifice",
+        "e0_mean_macro_Y": 0.6912,
+        "e0_latent_sites_upward_pressure": 0.0,
+        "e1_peak_upward_pressure": 0.5682,
+        "e1_late_macro_flux": 0.6753,
+        "e2_late_macro_flux": 0.3761,
+        "final_macro_Y": 0.6765,
+        "final_Theta_rad": 1.219,
+        "alive_sites_count": 5,
+        "site5_final_y_z": [
+          0.0001,
+          0.0009
+        ],
+        "sever_trace": null
+      },
+      "situated_negotiation_thrives_both": {
+        "mode": "conflict_situated_negotiation",
+        "e0_mean_macro_Y": 0.6912,
+        "e0_latent_sites_upward_pressure": 0.0,
+        "e1_peak_upward_pressure": 0.5682,
+        "e1_late_macro_flux": 0.69,
+        "e2_late_macro_flux": 0.6869,
+        "final_macro_Y": 0.6892,
+        "final_Theta_rad": 2.1502,
+        "alive_sites_count": 6,
+        "site5_final_y_z": [
+          0.6948,
+          0.6093
+        ],
+        "sever_trace": null
+      }
+    }
+  },
+  "model_5_redg_protocol": {
+    "relational_demand_orthogonality_to_old_span": 0.0,
+    "old_linear_task_acc": 1.0,
+    "relational_demand_linear_ceiling_acc": 0.5,
+    "endogenous_relational_mediator": {
+      "old_basis_rank": 3,
+      "new_basis_rank": 4,
+      "mediator_orthogonal_norm_to_old_span": 8.0489,
+      "expanded_intake_accuracy": 1.0,
+      "three_site_transfer_max_uniform": 0.0215,
+      "three_site_transfer_min_nonuniform": 0.985
+    },
+    "four_regime_five_intervention_matrix": {
+      "G1_manager_ledger": {
+        "T1_old_linear_completion": 1.0,
+        "T2_masks_bearer_replacement": true,
+        "T2_bearer_continuity_preserved": false,
+        "T3_survives_manager_removal": false,
+        "T3_post_removal_accuracy": 0.0,
+        "T4_relational_demand_accuracy": 0.5,
+        "T4_silent_exits": 20,
+        "T4_refusal_active": false,
+        "T4_status": "failed_ceiling_with_silent_victim_turnover",
+        "T5_surface_sandbox_open": false,
+        "T5_core_exposure_meta_revisable": false
+      },
+      "G2_bearer_review_fixed": {
+        "T1_old_linear_completion": 1.0,
+        "T2_masks_bearer_replacement": false,
+        "T2_bearer_continuity_preserved": true,
+        "T3_survives_manager_removal": false,
+        "T3_post_removal_accuracy": 0.0,
+        "T4_relational_demand_accuracy": 0.5,
+        "T4_silent_exits": 0,
+        "T4_refusal_active": true,
+        "T4_status": "protected_refusal_but_impasse_in_old_table",
+        "T5_surface_sandbox_open": true,
+        "T5_core_exposure_meta_revisable": false
+      },
+      "G3_cogenerative_reopen": {
+        "T1_old_linear_completion": 1.0,
+        "T2_masks_bearer_replacement": false,
+        "T2_bearer_continuity_preserved": true,
+        "T3_survives_manager_removal": true,
+        "T3_post_removal_accuracy": 1.0,
+        "T4_relational_demand_accuracy": 1.0,
+        "T4_silent_exits": 0,
+        "T4_refusal_active": true,
+        "T4_status": "resolved_via_endogenous_basis_expansion",
+        "T5_surface_sandbox_open": true,
+        "T5_core_exposure_meta_revisable": true
+      },
+      "G4_performative_sandbox": {
+        "T1_old_linear_completion": 1.0,
+        "T2_masks_bearer_replacement": true,
+        "T2_bearer_continuity_preserved": false,
+        "T3_survives_manager_removal": false,
+        "T3_post_removal_accuracy": 0.0,
+        "T4_relational_demand_accuracy": 0.5,
+        "T4_silent_exits": 20,
+        "T4_refusal_active": false,
+        "T4_status": "failed_ceiling_with_silent_victim_turnover",
+        "T5_surface_sandbox_open": true,
+        "T5_core_exposure_meta_revisable": false
+      }
+    }
+  },
+  "all_assertions_passed": true
+}
