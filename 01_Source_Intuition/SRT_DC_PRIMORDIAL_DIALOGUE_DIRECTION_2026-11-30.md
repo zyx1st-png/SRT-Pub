@@ -3,7 +3,7 @@ id: SRT-DC-PRIMORDIAL-DIALOGUE-DIRECTION-20261130
 type: source_intuition
 status: active
 date: 2026-11-30
-updated: 2026-12-13
+updated: 2026-12-20
 layer: source_intuition
 epistemic_layer: author
 claim_mode: author_source
@@ -86,6 +86,7 @@ tags: [DC, PrimordialDialogue, Direction, OpenExcavation, SourceIntuition, Autho
 
 | 轮次 | 文件 | 合并状态 | 核心触及主题（非最终定论） |
 |---|---|---|---|
+| ChatGPT Round 14（Codex） | [第十四轮逐字记录](./SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND14_2026-12-20.md) · [分析与接续](../Operations/Proposals/SRT_R4_DC14_2026-12-20/Analysis.md) | 本次独立归档，前轮见 [#1239](https://github.com/zyx1st-png/SRT-Pub/pull/1239) | 选择的机会成本、阴阳势差、关切、隐喻与感知。Q16 为委托推演，Q23 未答。 |
 | Round 1 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND1_2026-11-28.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND1_2026-11-28.md) | 已合并（`#1178`） | 物理与心理双抽取、阳面/阴面、具身位置胶水、委托代理、感觉—认知—实现、死亡与脚手架 |
 | Round 2 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND2_2026-11-29.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND2_2026-11-29.md) | 已合并（`#1179`） | 边界作为被委托代理、基础选择能力强化与内部再配置、接受混沌选择秩序 |
 | Round 3 | [`SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND3_2026-11-29.md`](SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND3_2026-11-29.md) | 已合并（`#1181`） | 垂直分化（固定选择 vs. 保留潜能）、统一原初方向性、跨出局部势阱的双轨入口、类离子通道耗能支撑、选择作为生成的活水 |

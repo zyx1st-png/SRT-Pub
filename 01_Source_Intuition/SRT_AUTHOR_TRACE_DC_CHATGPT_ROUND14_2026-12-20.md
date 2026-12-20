@@ -22,7 +22,7 @@ tags: [AuthorTrace, DC, ChatGPT, YinYang, Verticality, OpportunityCost, Metaphor
 
 # D-C 第十四轮｜从具体冲突的机会成本到感知本身就是选择
 
-[第十三轮原问（#1239 快照）](https://github.com/zyx1st-png/SRT-Pub/blob/6a5e3fa1ee5f0027296cb403b9ffb852bd838afc/01_Source_Intuition/SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND13_2026-12-20.md) · [D-C 系列目录](./SRT_DC_PRIMORDIAL_DIALOGUE_DIRECTION_2026-11-30.md)
+[第十三轮原问（#1239 快照）](https://github.com/zyx1st-png/SRT-Pub/blob/6a5e3fa1ee5f0027296cb403b9ffb852bd838afc/01_Source_Intuition/SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND13_2026-12-20.md) · [D-C 系列目录](./SRT_DC_PRIMORDIAL_DIALOGUE_DIRECTION_2026-11-30.md) · [本轮分析与接续](../Operations/Proposals/SRT_R4_DC14_2026-12-20/Analysis.md)
 
 **读法**　2026-12-20，Astra 与作者的连续对话。Q01–Q22 共 22 条作者回应，其中 21 条涉及理论，Q16 为委托推演。Q23 只收到收轮指令。开场的十二项判断按作者交接原文保存。
 
