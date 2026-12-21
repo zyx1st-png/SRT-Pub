@@ -78,4 +78,4 @@ git diff --name-status --no-renames d8c678d95d21ca2e988abff4585ce246dfc1b431 781
 
 互读材料 G11–15 为上表对应的作者源，IA15 为 #1242 的 AI-Q40-Q58.md，short15 是原答与提示摘录。V1 为 #1197，V2 为 #1217 正稿，Whole3、Whole4、Model13 依次为 #1227、1238、1240 整体候选或主报告。作者补答为 #1226 Author-Open-Comparison。负责人另查 #1226、G10 Q23、G14 Q6–8、15、17、G15 Q30–35、43–51 等原文，按[竞争论证](Competition.md)所引段落核对主张。初稿或互评中的模型标签、事实例子和二手引语，未因原件保留而获得额外确认。
 
-[竞争案第五节](Competition.md#L121-L135)按原文查对七项邻近解释。读 De Jaegher 与 Di Paolo 关于共同意义生成的段落、Sen 208–209 页、Neacsu 等结构学习与模拟范围、Kiefer 摘要与约束讨论，Denrell 与 March、Lakkaraju 等、Perdomo 等、Armstrong 与 Mindermann 的摘要或导言。前三种选择效应分属探索偏差、标签可见性、结果本身改变。引用只据原文覆盖的部分，未复跑这些外部研究。
+[竞争案第五节](Competition.md#L121-L135)按原文查对八份文献中的邻近解释。读 De Jaegher 与 Di Paolo 关于共同意义生成的段落、Sen 208–209 页、Neacsu 等结构学习与模拟范围、Kiefer 摘要与约束讨论，Denrell 与 March、Lakkaraju 等、Perdomo 等、Armstrong 与 Mindermann 的摘要或导言。其中三种选择效应分属探索偏差、标签可见性、结果本身改变。引用只据原文覆盖的部分，未复跑这些外部研究。
