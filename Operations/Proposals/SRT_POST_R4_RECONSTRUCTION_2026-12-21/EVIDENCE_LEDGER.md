@@ -59,3 +59,9 @@ git diff --name-status --no-renames d8c678d95d21ca2e988abff4585ce246dfc1b431 781
 - [机制与反证](Mechanisms.md)。保留方固定原稿后按所引行号摘读 #1195–1222，通读列名的整体初版、第三版、两次交叉摘述、Decision、Neon 第三版、两份作者记录及两份 Exchange，第二版核对初版全部改动。两份 Genesis、Coordination 正文选段。负责人补查 #1220 L39–59，#1223 Standing、StandingCross、Inquiry 及 #1224 Reconsider、Empowerment 文内引段，核 #1229 全文。[#1175 决策稿 L94–126](../SRT_ORIGINAL_MISSION_CALIBRATION_CANDIDATE_PROPOSALS_AND_DECISION_PACKET_2026-11-28.md#L94-L126)已撤回以后续写入反定义发生的提议。由此再查 #1174、1176、1177 合入后的现行正文，无须复活原假说。
 - 重建方固定原稿后通读 #1230–1232 正文和脚本、#1233 两份正文、#1234 脚本、#1238 Review，按全节检索 v4。其余 #1234–1240 为所引关键段及相关代码选读。负责人另核已引冻结、反馈、时间窗、作者回应、旧编码与重商。计算记录见上一节。未复跑早期 V1–V3 全部旧构造，未核全部附录、科学类比及档案转引的论文。涉及它们只保留文本溯源、可直接审查的构造和条件推论。物理、生命、主观体验没有因此取得实证支持。
 - [十四项审计](Audit.md)给出主轴、L0、One、集体、P0-03 和 HP-B 等基线段落及会使判断改变的对照。核对编号和链接，使用固定提交的 Git 对象或基线工作树查路径与行数，并逐档检索 114 处带引号的片段（去格式与空白，含卷三 L116 的模型用语）。这只能检查字面存在，归属和上下文另行核查。
+
+### 互读前的固定材料
+
+第一阶段 [#1244](https://github.com/zyx1st-png/SRT-Pub/pull/1244) 头为 e42f5a9c4434f590f1a6c136e74a74887b02ae9b。差异仅限本目录，预检零失败，远端 governance-preflight 通过。第二阶段以此为比较基线。三方隔离形成的原稿在 [Plain](First/Plain.txt)、[R4](First/R4.txt)、[Neon](First/Neon.txt)。保留当时的推测、数字和归因错误，便于与改判对读。Plain、Neon 各一处本机绝对路径缩为 dialogue.txt，副本 SHA-256 依次为 `47ae4157e98a9bd75cfceb4d3dfb5da2a8e3c2f720b7b936505353c2573b085a`、`fa77e5c43c458b2650de611ab132197e4922b17e21ddd5cd53fdedd06e0b904f`。R4 原样。可用 `uv run python First/recover.py` 从固定 Git 对象重建问答包，已用 cmp 验证与原输入相同。
+
+互读用同一组副本。两路 Codex 分别已接触旧稿或近期稿，Antigravity 由原 Gemini Neon High 会话继续。每方可读其余两稿、#1226 作者补答、G11–15、第十五轮末卷、#1197、#1217、#1227、#1238 及 #1240 相应整稿。交叉问题相同，一次成功的照料让配合更好，却使旁人再也难判断受助者能否接手。分别要求反驳并自改，未分发本轮负责人综合结论。
