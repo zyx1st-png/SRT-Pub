@@ -87,6 +87,8 @@ tags: [PostR4, Reconstruction, Research]
 
 [7 月 11 日 CT3–05 至 08](../../../01_Source_Intuition/SRT_CHOICEMAP_CONCERN_ECOLOGY_GOVERNANCE_TRACE_2026-07-11.md#L136-L193)已有作者“V7，随着 D 值升高逐层增加”，并选择 W5 的递归更新与 X5 的标量摘要、多轴剖面。[同日 CT4–01 至 03](../../../01_Source_Intuition/SRT_CHOICEMAP_CONCERN_EMERGENCE_AND_CONVERGENCE_TRACE_2026-07-11.md#L38-L76)保留“合并可以关闭pr但不能关闭pr的生成”和个体、局部、全局的偏离。这条脉络使 Q46 对 d 的提醒有实质来由。Q46 长答 L185–187 的规范分流是归档校注，不能倒作当场提问。
 
+[7 月 31 日 CT5–02 至 04](../../../01_Source_Intuition/SRT_CHOICEMAP_CONCERN_RESELECTABILITY_PROXY_LANGUAGE_EMBODIED_POSITION_CONTINUATION_2026-07-31.md#L108-L131)里，作者主动说“自我关切只是关切本质的窄化版本+5”，又提出“存在和秩序，可选择与可再选择”。把对他人的关切一概理解成扩大自我，会抹去这个纠偏。G14 Q9 对旧 d 的提醒同样值得保留。
+
 [11 月 24 日裁决 L73–81、95](../../../01_Source_Intuition/SRT_AUTHOR_ADJUDICATION_R3_06_CONCERN_VALUE_CONSTITUTIVE_DEPTH_2026-11-24.md#L73-L95)与[总收口 PT05–07](../../../01_Source_Intuition/SRT_AUTHOR_ADJUDICATION_R3_CLOSEOUT_GLOBAL_SUBTRACTION_2026-11-25.md#L109-L115)给出后来的分工。[R4 定义 L38–45](../../../_SRT_D_VALUE_CANONICAL.md#L38-L45)的广义关切关乎生成机会成本，范围、深度、强度、方向是四个观察角度，和 Q45 的四类所指可以交叉。规范 d 则在声明了真实赌注和不可逆风险的模型里，取效用对风险状态的梯度范数。即使单位和风险坐标固定，从 (1,0) 变成 (0.6,0.8)，第二项开始有分量，范数仍为 1。从 (1,0) 变成 (2,0)，范数翻倍，没有多出一个方向。前例甚至还只是同一坐标系内的重配。
 
 因此要独立处理三处悬案。**P1-05** 问广义关切怎样接到具体风险敏感量。**R3-06-O1** 问原初差异本身是否已有价值性质，Q31–35 给出了比旧开放位更强的肯定直觉。**HP-B** 问何以有切身体验，不能靠形成组织或 d 的变化关闭。即使把体验当作原初承诺，具体的听觉质感、多个声部为何成为一次“我们不对”的体验，仍各有解释责任。

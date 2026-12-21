@@ -50,3 +50,12 @@ git diff --name-status --no-renames d8c678d95d21ca2e988abff4585ce246dfc1b431 781
 - #1233、1235、1240 从各自提案目录运行 `uv run python scripts/verify_r4_deep_generative.py`、`uv run python scripts/verify_r4_reverse_cross_deepening.py`、`uv run python scripts/verify_r4_dc13_models.py`。三次 `cmp` 新旧 `results/verification_results.json` 均逐字节相同。
 - 在 #1233 原目录运行 #1234 的 `probe_order.py`，不留跨步残余 66.09°，只保留负担且有退出 70.64°、72 人次。#1238 `Review.md` L41–61 在 #1235 目录以 `uv run python` 执行，冻结残差 0.0472574，拟合后 4/4，96/100 满秩。
 - [断链对照](Concern.md)的论证与判负先固定于 `738892fdf11ca5852087753fed5f4e463e1d3235`。在本目录 `uv run python ring_check.py`，结果见正文。种子重复不充当独立样本，保留输入全由脚本构造。
+
+### 核读与取舍
+
+12:31、12:43 UTC 两次核对 main、#1243 和 85 个 PR 的 head、开合及合并状态，无新增差异。首次固定原稿后，另外三路核读因会话用量中断，恢复原任务后才收齐。各路均为 Codex，未把后续工作列作隔离初判。
+
+- [作者与 AI 读源](Dialogues.md)。读源分工全文核对基线 P1–8、G1–10、平行第四轮、专题 A 后记共 20 档 6568 行，另读 G11–15、G13 交接、G14 分析、G15 分析、前篇及三卷合计 12 档 3980 行。G14 有 23 题，22 条回应含一次委托。G15 三卷按 18、21、19 题核对提示和作者引文。负责人按争议回到文件，补读 #1223–1228 另存的作者答复和 7 月、11 月原裁决。G11、12 完整题面，G13 略去的长文，G15 AI 逐字导出缺失。故不以短答认可模型未见的全文，后写校注以校注引用。G13 H L55 与 G15 Analysis L42 对 HP-B 的表述以[现行 L21、80](../../../Philosophy/SRT_HardProblem_Epistemology.md#L21-L80)校正。
+- [机制与反证](Mechanisms.md)。保留方固定原稿后按所引行号摘读 #1195–1222，通读列名的整体初版、第三版、两次交叉摘述、Decision、Neon 第三版、两份作者记录及两份 Exchange，第二版核对初版全部改动。两份 Genesis、Coordination 正文选段。负责人补查 #1220 L39–59，#1223 Standing、StandingCross、Inquiry 及 #1224 Reconsider、Empowerment 文内引段，核 #1229 全文。[#1175 决策稿 L94–126](../SRT_ORIGINAL_MISSION_CALIBRATION_CANDIDATE_PROPOSALS_AND_DECISION_PACKET_2026-11-28.md#L94-L126)已撤回以后续写入反定义发生的提议。由此再查 #1174、1176、1177 合入后的现行正文，无须复活原假说。
+- 重建方固定原稿后通读 #1230–1232 正文和脚本、#1233 两份正文、#1234 脚本、#1238 Review，按全节检索 v4。其余 #1234–1240 为所引关键段及相关代码选读。负责人另核已引冻结、反馈、时间窗、作者回应、旧编码与重商。计算记录见上一节。未复跑早期 V1–V3 全部旧构造，未核全部附录、科学类比及档案转引的论文。涉及它们只保留文本溯源、可直接审查的构造和条件推论。物理、生命、主观体验没有因此取得实证支持。
+- [十四项审计](Audit.md)给出主轴、L0、One、集体、P0-03 和 HP-B 等基线段落及会使判断改变的对照。核对编号和链接，使用固定提交的 Git 对象或基线工作树查路径与行数，并逐档检索 114 处带引号的片段（去格式与空白，含卷三 L116 的模型用语）。这只能检查字面存在，归属和上下文另行核查。
