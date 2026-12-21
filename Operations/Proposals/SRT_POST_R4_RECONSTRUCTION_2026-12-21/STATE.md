@@ -16,8 +16,8 @@ tags: [PostR4, Reconstruction, Research]
 
 # Post-R4 项目进度
 
-正式基线 main d8c678d95d21ca2e988abff4585ce246dfc1b431。授权取开放 #1243 的 acae4b4577，入口及版本见[证据记录](EVIDENCE_LEDGER.md)。R5-01A、HOLD、封存与正式定义维持原状。
+基线 main d8c678d95d21ca2e988abff4585ce246dfc1b431。授权取 #1243 的 acae4b4577，入口和版本见[证据记录](EVIDENCE_LEDGER.md)。正式 R5-01A、HOLD 和封存保持不变。
 
-第一阶段 [#1244](https://github.com/zyx1st-png/SRT-Pub/pull/1244) 已交付[十四项审计](Audit.md)、[作者与模型读源](Dialogues.md)、[机制回查](Mechanisms.md)和[断链复核](Concern.md)。第二阶段在 codex/post-r4-rebuild-1221，4d757d129 留存三份初稿和中性包重建程序。互评及[竞争重建](Competition.md)以此分支头为准。
+[#1244](https://github.com/zyx1st-png/SRT-Pub/pull/1244) 的[审计](Audit.md)和 [#1245](https://github.com/zyx1st-png/SRT-Pub/pull/1245) 的[三方互评与竞争重建](Competition.md)已经固定。第三阶段分支 codex/post-r4-whole-1221，以 #1245 头 cfff73cc2 为比较基线。
 
-当前取舍为保留发生与留效的分界，补入新关系怎样生出新利害，正面比较原初价值体验强案。几种理论在通常成功记录上等价。下一步先固定三项判别设计，再复算、起草独立整体稿和最小裁决集。只在真正需要作者裁决的分支停下。
+[三个判别问题](Tests.md)已在计算前固定。下一步依次检验补测和学习、未使用的接手权、同分下的个人期限。未裁决的原初价值体验、统一方向与有限性不靠计算定案。完成判别后写整体候选和裁决集。
