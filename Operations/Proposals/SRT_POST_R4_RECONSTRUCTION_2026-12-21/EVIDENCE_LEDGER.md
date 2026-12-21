@@ -3,7 +3,7 @@ id: SRT-POST-R4-EVIDENCE-LEDGER-20261221
 type: research_memo
 status: draft
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 layer: operations
 epistemic_layer: os
 claim_mode: candidate
@@ -65,3 +65,17 @@ git diff --name-status --no-renames d8c678d95d21ca2e988abff4585ce246dfc1b431 781
 第一阶段 [#1244](https://github.com/zyx1st-png/SRT-Pub/pull/1244) 头为 e42f5a9c4434f590f1a6c136e74a74887b02ae9b。差异仅限本目录，预检零失败，远端 governance-preflight 通过。第二阶段以此为比较基线。三方隔离形成的原稿在 [Plain](First/Plain.txt)、[R4](First/R4.txt)、[Neon](First/Neon.txt)。保留当时的推测、数字和归因错误，便于与改判对读。Plain、Neon 各一处本机绝对路径缩为 dialogue.txt，副本 SHA-256 依次为 `47ae4157e98a9bd75cfceb4d3dfb5da2a8e3c2f720b7b936505353c2573b085a`、`fa77e5c43c458b2650de611ab132197e4922b17e21ddd5cd53fdedd06e0b904f`。R4 原样。可用 `uv run python First/recover.py` 从固定 Git 对象重建问答包，已用 cmp 验证与原输入相同。
 
 互读用同一组副本。两路 Codex 分别已接触旧稿或近期稿，Antigravity 由原 Gemini Neon High 会话继续。每方可读其余两稿、#1226 作者补答、G11–15、第十五轮末卷、#1197、#1217、#1227、#1238 及 #1240 相应整稿。交叉问题相同，一次成功的照料让配合更好，却使旁人再也难判断受助者能否接手。分别要求反驳并自改，未分发本轮负责人综合结论。
+
+### 双向评议
+
+12:46 UTC，原 Antigravity 的 Gemini Neon High 会话收到互读材料。23:39 UTC 恢复后核对 #1159–1243、main 无变化，新增本工程 #1244。三份初稿摘要值仍同上。Neon 与 Plain 已落盘，R4 评议因会话用量中断，恢复原任务后另核成稿。以下用各路最终留存的文件，不用中途读到的版本。各行引用均从对应文件开头起算。
+
+| 评阅文本 | 最终 SHA-256 | 改判及范围 |
+|---|---|---|
+| [Plain](Review/Plain.txt) | `2f1c876eb0b9fbb4c466b7466eb624072e37cd1d397364ec703538ccf9cf634b` | L18–24、28–38、42–52。撤回以留痕为起点的本体含义。输入范围在 L54 |
+| [R4](Review/R4.txt) | `a34ff7d14cfbb1e97bb9e0d2dad523502ceb070513deef69570d0fc3b6e5d5c2` | L20–26、30–40。收窄共同参与判断，提出内在价值的强补充。输入范围在 L42 |
+| [Neon](Review/Neon.txt) | `be8cdef9538409700e47a35c10baea1b6d80c87ba0de42e60e06a18ed960868a` | L5–11 自报阅读范围及字节数更正，L16–55 撤回 A3 必要性、A4 充要式等。可核实实际字节数，误差成因是模型自述 |
+
+互读材料 G11–15 为上表对应的作者源，IA15 为 #1242 的 AI-Q40-Q58.md，short15 是原答与提示摘录。V1 为 #1197，V2 为 #1217 正稿，Whole3、Whole4、Model13 依次为 #1227、1238、1240 整体候选或主报告。作者补答为 #1226 Author-Open-Comparison。负责人另查 #1226、G10 Q23、G14 Q6–8、15、17、G15 Q30–35、43–51 等原文，按[竞争论证](Competition.md)所引段落核对主张。初稿或互评中的模型标签、事实例子和二手引语，未因原件保留而获得额外确认。
+
+[竞争案第五节](Competition.md#L121-L135)按原文查对七项邻近解释。读 De Jaegher 与 Di Paolo 关于共同意义生成的段落、Sen 208–209 页、Neacsu 等结构学习与模拟范围、Kiefer 摘要与约束讨论，Denrell 与 March、Lakkaraju 等、Perdomo 等、Armstrong 与 Mindermann 的摘要或导言。前三种选择效应分属探索偏差、标签可见性、结果本身改变。引用只据原文覆盖的部分，未复跑这些外部研究。
