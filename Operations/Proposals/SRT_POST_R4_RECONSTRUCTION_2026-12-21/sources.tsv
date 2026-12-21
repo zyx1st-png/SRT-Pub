@@ -1,0 +1,86 @@
+pr	status	head	merge_base	landing	head_in_main	paths	title
+1159	merged	74b69ba6a31229dbad9d85f4e0d9febf87124505	1d8e8e328b76011b4656d69216c5434ba4da204f	d907de18dd2094253263e8c750b7d3cffe1532ec	1	29	canon(r4-a): unify generative ontology spine, core definitions, and direct Core_22 conflicts
+1160	merged	042ea22d1e7e1aa9fc32771e42b395094d54d4c2	d907de18dd2094253263e8c750b7d3cffe1532ec	e4ba0a55525ecde2fa9127afcdff5237f68ab538	0	25	canon(r4-b1): unify Core_22 equations anchor, deepen P1-T03/P1-T08, add B15 5-scales, and clean Reference_Dynamics
+1161	merged	3d3733fae7894adffcaa6e0b57b58252910a3b76	e4ba0a55525ecde2fa9127afcdff5237f68ab538	dc0e89055cf0084a142aa7fb22cac8c1a3f29e74	0	45	canon(r4-b2): reconstruct Core_12a/12b/13a/14/L1_Formalism around recursive history, Ghost triage & 5 cross-scale mechanisms
+1162	merged	ce3ef06b0de4850ed1edbfebc5655a477b7b901f	dc0e89055cf0084a142aa7fb22cac8c1a3f29e74	1beacba722afe125e25549128e7d7749dc956dc3	0	59	canon(r4-c1): reconstruct Core_Law common mechanisms hub and Philosophy/social-political core
+1163	merged	dd270b4c9e7c07c094a2d44a505c1c5178409b96	1beacba722afe125e25549128e7d7749dc956dc3	f535815924a9d3392fb50240b64832a622571192	0	55	canon(r4-c2): reconstruct Physics & cross-scale generation, close NODE-LIFE-DISSIPATIVE EA-4, and sync Core_13b/Core_25
+1164	merged	bc1ce58047f7dff48ca7c3143d5ec22c18e2fd85	f535815924a9d3392fb50240b64832a622571192	2ec7f76aae3e16c9e9febf9bbc04447bda37109b	0	74	canon(r4-c3): reconstruct AI artificial/co-generation domain and execute ENG-03 atomic cleanup
+1165	merged	c781d9da19c987e2142ec072f7d6f451ad715ed3	2ec7f76aae3e16c9e9febf9bbc04447bda37109b	7010cc5df94af2b11adaf6e856d84bd6265e922c	0	41	canon(r4-c4): reconstruct Neuroscience & holistic generative cognition bidirectional trunk
+1166	merged	b83affa0b23e295378adc7dc01014992de74c092	7010cc5df94af2b11adaf6e856d84bd6265e922c	8f7d9098d4669786b0e1dc2f9836e46fd13c7aa7	0	31	R4-C5-A: Spirituality, Praxis & Co-Generation Bidirectional Reconstruction (Keep §18 CΨ OPEN)
+1167	merged	7aa88b6c01001762773f6a2316d53c1ad5c5d84e	8f7d9098d4669786b0e1dc2f9836e46fd13c7aa7	11235a3e61362cb6bcd1e53f7a0b9e3e440fec70	0	57	R4-C5-C/D: Approved D1–D6 Core Owner Writebacks, §18 CΨ Option 1 Resolution, R3-02 Three-Law Synthesis & Full-Repo Consistency Closeout
+1168	merged	6937c9b84cba5ac57e3a415ce7a3070e75393d62	11235a3e61362cb6bcd1e53f7a0b9e3e440fec70	e8a9eaebd8972f117ff6bd68f850f49d8ebf413b	0	4	materials: retain Rovelli relational physics and generative ontology corpus (B1)
+1169	merged	3dc0dac6ec9affefb68b2e35742a4ad4ab7b2575	11235a3e61362cb6bcd1e53f7a0b9e3e440fec70	b148397d622e4c4c9d8445f70b17e5e562af79e4	0	2	docs(proposal): Post-R4 theory growth candidate memo & R5 research program proposal (non-canonical)
+1170	merged	1ff88b9a21dd3427c0e0a596fa993289472364a7	b148397d622e4c4c9d8445f70b17e5e562af79e4	6aa5f11b4c03758e6727cbef1d60d3a0fafa64af	0	4	materials: Zhou BBB selective protein transport (B1 / O-track candidate)
+1171	merged	69234d509d7070c9ed7f3f0889a6f1f0a8e8d196	b148397d622e4c4c9d8445f70b17e5e562af79e4	246c2475680e65f15aba84d27e73a5816fb41d9e	0	1	chore(status): authorize R5 and switch CURRENT NEXT to R5-01A
+1172	merged	fc84622e4c73b4dc4cdffbcd91780c5824a3cd32	246c2475680e65f15aba84d27e73a5816fb41d9e	1e732579c0ec4d14d2b5a802ea18e0d3c2a20194	0	4	materials: multibubble geometry and active interface remodeling corpus (B1 / R5-01A)
+1173	merged	34fce75e39bca47bfcd458ae850960efd2de8ea8	246c2475680e65f15aba84d27e73a5816fb41d9e	f754946f05dcd2352a428cde6acf7701f8ea98ab	0	7	research(r5-01a): Stage-1 calibrated mechanism archive & reproducible S1/S2/C2 package (non-canonical)
+1174	merged	5cf09f7a8e5412b8d8bbc6662cd3f931d9a6b50e	246c2475680e65f15aba84d27e73a5816fb41d9e	1863ea167ec72885c412497e02ceabcc99470996	0	1	docs(core-law): 新增面向人类研究者的 SRT 连续理论主文本（三轮独立评审收口）
+1175	merged	1e5c376c57cc6e56d392350c0e9a04393fbeba0a	246c2475680e65f15aba84d27e73a5816fb41d9e	acd2084bf8fcc0107b4550c249bbc8c7091afa28	0	4	proposals: SRT 原初理论使命回溯与核心骨架校准研究报告暨四类候选调整方案（2026-11-28）
+1176	merged	16db2d4592e9b5eefe19985dddf12cd085f112f4	1863ea167ec72885c412497e02ceabcc99470996	427217ac9009cc59247c8e9f1b6ea8855cc1bf05	0	44	errata(math): 独立核实并修复/隔离 9 处硬数学错误（不顶替新启发式公式，2026-11-28）
+1177	merged	e87fab0f4830581d3b85f900660a4dbb1e0ee095	acd2084bf8fcc0107b4550c249bbc8c7091afa28	e2092915126c64d2db5d18c9f193951f2a61833d	0	20	docs(calibration): 小范围原初理论使命与五大领域基础突破方向校准（2026-11-28）
+1178	merged	75f90b6c0572a188821a0e4e4ffc68c49f5bf0f7	acd2084bf8fcc0107b4550c249bbc8c7091afa28	28792e08a9a612873368fdd0348918f5d219792a	0	1	docs(source-intuition): 沉淀 D-C 第一轮原初理论对话逐字作者源记录与复核校准（2026-11-28）
+1179	merged	2afba641e53d6b8663f9e27c710b8725fdbe9dd2	e0f8f88ba1dbeeef7517dcd241def9a15e557470	0de71be25430f171a10039f52f35c3b12c0f10d6	0	1	docs(source-intuition): 沉淀 D-C 第二轮原初理论对话逐字作者源记录与跨尺度代理化校准（2026-11-29）
+1180	merged	63a6890db8360b5dfb6fa12e0b7e31b2752f924d	e2092915126c64d2db5d18c9f193951f2a61833d	e0f8f88ba1dbeeef7517dcd241def9a15e557470	0	10	chore(bundles): hotfix 4 domain bundle last_commit dates after #1177 squash-merge
+1181	merged	df194c48689e3cd67fda608cdf47451a88e9021f	0de71be25430f171a10039f52f35c3b12c0f10d6	5e983e8203da6cf8edd282bff864a688b5c26b4f	0	1	docs(source-intuition): 沉淀 D-C 第三轮原初理论对话逐字作者源记录与具身价值生成校准（2026-11-29）
+1182	merged	5e64f2fab334cb7aba6b08d635735ae68dae36f5	5e983e8203da6cf8edd282bff864a688b5c26b4f	26558f00114b37f1edb0b5d876f1bf9e2fdcaa78	0	3	docs(source-intuition): 沉淀 D-C 第四轮原初理论对话逐字源记录与开放挖掘工作方向（2026-11-30）
+1183	merged	af8b4810d4f27c91641af86662a97ed8ec8cf78a	26558f00114b37f1edb0b5d876f1bf9e2fdcaa78	69896bc0fdbf91593bedc23fe5f756e69fac816b	0	1	docs(source-intuition): 沉淀 D-C ChatGPT 独立第一轮原初直觉逐字源记录（2026-12-01）
+1184	merged	66aa8b409e59d5f6087654f58cbf1cd2cb532cb4	69896bc0fdbf91593bedc23fe5f756e69fac816b	f05f10286155eedc3aad5832be1585418765caee	0	1	docs(source-intuition): D-C ChatGPT 独立第二轮作者源记录与内外压力测试（2026-12-01）
+1185	merged	a25aee89b523e703610804127980a0cc84dad6a3	69896bc0fdbf91593bedc23fe5f756e69fac816b	7d10d3a15b8cdf5e90517785f76884ababb8cf63	0	3	docs(source-intuition): 沉淀 D-C 第五轮开放挖掘逐字作者源记录、Softmax 对比留存与索引同步（2026-12-02）
+1186	closed-unmerged	0721d6f4eba69c838b54e149342622f2ac84e5f4	7d10d3a15b8cdf5e90517785f76884ababb8cf63	-	0	1	SRT 研究认知架构重整：问题驱动、生成优先、治理后置
+1187	merged	2ea1e8aa1845f0d2edf020d24ee8d99660d42030	7d10d3a15b8cdf5e90517785f76884ababb8cf63	1294597788a7ab533f301bed3220ed8d2068d6f8	0	7	SRT 认知架构重整 1：现行状态收口与历史背景化
+1188	merged	522972f8c4665a0433d69fdc9f27e462623769ee	1294597788a7ab533f301bed3220ed8d2068d6f8	84a9ae347e2b8434966f571dd76e82a20319eb6d	0	26	SRT 认知架构重整 2：问题驱动启动与治理后置
+1189	merged	22f0213fe9009028400d9dd0e1255ff3b5d69945	3452124a30faf29f38586e70aca877d825a57712	99a4653b1cfcbe70d43979fb7849f2f3257ab289	1	12	SRT 启动器微调：跨模型 D-C 检索与研究压测
+1190	merged	60e07d7c76ad35bfb1f33f224c7572aa30e659a6	84a9ae347e2b8434966f571dd76e82a20319eb6d	3452124a30faf29f38586e70aca877d825a57712	1	10	hotfix(bundles): deterministic rebuild on post-#1188 main
+1191	merged	53834ce747ccc3eb6afd9aca6ecff055112e81cf	99a4653b1cfcbe70d43979fb7849f2f3257ab289	34389597c25ce8de0f2c60fe34a7fb4c67d47b4b	0	1	docs(source-intuition): D-C ChatGPT 独立第三轮——同源对齐、选择代理与自律赋权
+1192	merged	dfeebe9ff6caed225a0d308b50b2f2ead84623c9	34389597c25ce8de0f2c60fe34a7fb4c67d47b4b	06d725e03399f987a3a3e033fc20e6b93aab593c	1	2	docs(source-intuition): synchronize D-C merged-round indexes
+1193	merged	5d819ad077e15a230d87d6654522270e95b062c8	99a4653b1cfcbe70d43979fb7849f2f3257ab289	f7d33fe32c1caed25b3a4c41418383a5056bb36b	1	1	docs(source-intuition): record D-C Round 6 verbatim trace, AI guidance, and R4/R5 analysis
+1194	merged	eb207ba6b0a3b0cebea12e53064733f93d893eed	99a4653b1cfcbe70d43979fb7849f2f3257ab289	ae0d067719bc852b4e8288df7bf7375f3f8651b4	0	2	docs(source-intuition): record D-C Round 7 verbatim trace, AI guidance, and R4/R5 analysis
+1195	merged	7e4723733860add8dfe581e3c993b188d7632374	ae0d067719bc852b4e8288df7bf7375f3f8651b4	42c00e1a955c42f43a6a71073cabd0edcca34b62	0	3	docs(proposals): archive Gemini 11-round independent synthesis V0 and sync D-C indexes
+1196	merged	174313e38bea59f2213a36e048224974272372bb	42c00e1a955c42f43a6a71073cabd0edcca34b62	7c4834b747e4b71ef24fc3af942a3362ba447111	0	4	D-C: preserve ChatGPT Round 4 author trace and selection-centered closure
+1197	merged	d93a4d5898c5a3f4f1691f75e90d42c81871c0e1	7c4834b747e4b71ef24fc3af942a3362ba447111	ff765bdaa7fedae8a28bbe7532c45ddaa6f3c752	1	1	D-C: archive independent ChatGPT V1 and selection mechanism research roadmap
+1198	merged	141cb74d4f1ad971a1731eb4c73aaca338bae514	7c4834b747e4b71ef24fc3af942a3362ba447111	98606c3caccf1cd40e4abca0ee2050ba0daf8410	1	1	docs(proposals): archive Gemini independent V1 reconstruction and selection-scaffold mechanism proposal
+1199	merged	72b775165c88ac4ab9cb13b90ef064c93051af08	ff765bdaa7fedae8a28bbe7532c45ddaa6f3c752	bfbbcb66d47683bf61e8d95242d92592b670caf9	0	1	D-C: ChatGPT independent generative theory research round 1
+1200	merged	a79a9dd3ae9ca2b3063d3b9b8377474cad6c826a	ff765bdaa7fedae8a28bbe7532c45ddaa6f3c752	2def80841d6caeeeb184cdd36b360b474f0bd6b9	1	1	research(proposals): archive Gemini dual-model independent generative research Round 1
+1201	merged	19e44ffa007516bff4ff0c9d314e5a6b8b1538cf	bfbbcb66d47683bf61e8d95242d92592b670caf9	310780385fbd60adf7c77f6a4320de4fe6c3291e	1	1	D-C: first-round generative research discovery confluence
+1202	merged	e5d68caee5bb732d7240fe3078c7547e4509c74e	bfbbcb66d47683bf61e8d95242d92592b670caf9	5bc39ab206af1e087757cdca1cd9f46029b15dcf	1	1	research(proposals): archive Gemini dual-model Round 1 generative convergence
+1203	merged	a8e7e5bb55441a0952182c7fea04300af3fde1a1	5bc39ab206af1e087757cdca1cd9f46029b15dcf	c243bd519080a76be66aa9030868d96e94d96016	1	3	D-C Topic A: generated comparability, opposing action and use-dependent interface retention
+1204	merged	f54ed2dde665a7118c97210015bb8968ef69fa87	5bc39ab206af1e087757cdca1cd9f46029b15dcf	cbc97d003b12ace774603347908e8cefde2308c1	1	3	research(proposals): archive Gemini independent research for SRT Topic A (primordial comparison & new reality relations)
+1205	merged	02e2a82dc4ca549284dc38d614229198e9d71ec0	cbc97d003b12ace774603347908e8cefde2308c1	aa758d9ba387051d2280f7d9c061707f84f9f770	1	3	docs(source): D-C ChatGPT Round 5 — 具体位置展开、多视角本体与可比对性
+1206	merged	783da9b3e71fc5bb25948cb7bcc722320ec38a23	02e2a82dc4ca549284dc38d614229198e9d71ec0	925e2fbd35542a57abda624dd67fc99477dafecc	1	3	docs(source): D-C ChatGPT Round 6 — 方向性的位置绑定、垂直结构与生成性感知
+1207	merged	07fc2b1d45a1bb6cc8a6c6266c8a0b9c2b146586	783da9b3e71fc5bb25948cb7bcc722320ec38a23	381b65af836ee4aec30474e11f5c362b9af8d057	1	3	docs(source): D-C ChatGPT Round 7 — 方向性的递归生成、一与多、场性垂直结构及共同维度
+1208	merged	0389fd333d7190e43b1696952f5b894876728002	381b65af836ee4aec30474e11f5c362b9af8d057	e2b744d87c4acfba593e18e0dfb427e24a448734	1	3	docs(source): D-C ChatGPT Round 8 — 同源性、一多一体、广延与现实/可能性张力
+1209	merged	bba4cfab4853a0c5e176a290b38dbc561c64c420	e2b744d87c4acfba593e18e0dfb427e24a448734	060f0f841ebae2f4e1eeed96711c643f915df66a	1	3	docs(source): archive post-Topic A author dialogue — 原初选择、定向非均匀化与协调共生
+1210	merged	65f224b99580576e4548b40efb28f252d34c7bc2	060f0f841ebae2f4e1eeed96711c643f915df66a	aedecab4b3a9aadd7428df4fc92a67a6c2295093	1	3	docs(source): D-C 独立第四轮平行会话——客观性、场域归一化与责任
+1211	merged	68ab254c00f9d620b054618dc54749be5e4796c7	aedecab4b3a9aadd7428df4fc92a67a6c2295093	f5a2dc1d9bc6572f24964fe3b07bc2fd578f782b	1	1	research: D-C 专题 A 第二轮独立研究 — 方向性的共同生成
+1212	merged	486e2f1835b8061f1d699ba8a30027265ecc317e	aedecab4b3a9aadd7428df4fc92a67a6c2295093	0b95c6e13cb4509a5dd2464228a8c1717b77ff69	1	3	docs(source): D-C ChatGPT 第九轮——维度聚焦、Stress、共振与赋权
+1213	merged	efa7d5591f16c37c89d1ef157ed8e980d0b69584	0b95c6e13cb4509a5dd2464228a8c1717b77ff69	5b62a921407adad1e28ca06dc3b66f47b1b0828d	1	3	research(proposals): archive Gemini Topic A Round 2 primordial genera…
+1214	merged	fe2eab3604fc0aaf842e904b6db8c1fe9db4e17f	38b203c6431fe963f820a4a41d050ca6e83796ce	3400d1ff78673ac5ac15349b96ee3723f1004135	1	3	research(srt-dc): Gemini independent deepening on primordial directio…
+1215	merged	7490cb88a7932f97a3de63166bf91c8ebdad15b4	5b62a921407adad1e28ca06dc3b66f47b1b0828d	38b203c6431fe963f820a4a41d050ca6e83796ce	1	1	D-C 独立深化研究｜当不对齐消失以后，方向还在哪里？
+1216	open	6e884e5f27df6c925a3f708369e57229cbb3ea1a	3400d1ff78673ac5ac15349b96ee3723f1004135	-	0	1	research(proposals): archive Gemini independent SRT V2 theoretical re…
+1217	open	58e38df6a33684d064b64fa4364bc2ec17074613	3400d1ff78673ac5ac15349b96ee3723f1004135	-	0	2	SRT 独立 V2 整体理论重构与路线重判（Codex）
+1218	open	469b0a86b6271da7572f5910baa78d7c129d0f06	3400d1ff78673ac5ac15349b96ee3723f1004135	-	0	1	SRT 双 V2 交叉研究第一轮｜共同辨认、等待与选择能力的形成（Codex）
+1219	merged	8bb7673e04e3be3bbf13db43acca6a3c7fbe68a1	3400d1ff78673ac5ac15349b96ee3723f1004135	a717133bdad2677aa26fb8d53b202040de8938d8	1	1	research(srt-v2): Gemini Direction 1 on continuous extension, vertica…
+1220	merged	a79c2e207805fa15e900e63805d5d093426abc95	3400d1ff78673ac5ac15349b96ee3723f1004135	6901c921a9fb7e1789cd6465f39b7105896d7daf	1	1	SRT V2 第二轮深化｜谁的等待，后来成了谁的能力？
+1221	merged	a98722011d4c582da1828b377fba5c338e264749	3400d1ff78673ac5ac15349b96ee3723f1004135	e2d19d80d57605371fca601ba422dd1754d74821	1	1	SRT V2 第三轮深化｜一段共同历史，何时第一次能被分别带走？
+1222	merged	b3254ac645c54dbf84204ba142c94d459eb15b0b	3400d1ff78673ac5ac15349b96ee3723f1004135	6695660ab6631a0448f74330d7bd961c82b858aa	1	3	D-C 第十轮｜神性、参与、差异的潜藏与生成潜能研究计划
+1223	merged	7de4fb1e6275cc74df7aff880f7fd48cd91b4220	3400d1ff78673ac5ac15349b96ee3723f1004135	b899db8da5e5ed3d76947b0bd3c99a0f289bbd12	1	31	SRT V2 阶段收束｜差异的潜藏、八轮交叉研究与跨具身延续的作者答复
+1224	merged	63f9074765396bde49059905c4b30c0e00088656	3400d1ff78673ac5ac15349b96ee3723f1004135	25e06b5ef472740820c8941104a0847c5c5900e1	1	29	SRT 研究复盘｜R4 后的五次转向、第二次重构与赋权纠偏
+1225	merged	b941df3b4ecbece8402e8e2f3de408c0ea9b4043	3400d1ff78673ac5ac15349b96ee3723f1004135	0ed2fdd9553e2781cafba8eb5eb78944c00ab791	1	12	SRT｜R4 整体优化两版、双模型交叉研究与脚手架退出生成的作者改判
+1226	merged	9491a3ebf1f6feefca56d6671749c3526dec0ee5	0ed2fdd9553e2781cafba8eb5eb78944c00ab791	c5211b2c775e75687a43a162670355a1f88e3117	1	3	归档开放比对与维度生成的作者回应、四轮双模型研究及 R4 整体重构交接
+1227	merged	f01f6c7c9526df520be54676768a64892826134c	9491a3ebf1f6feefca56d6671749c3526dec0ee5	34bba1e87769ed3de74f163ace52084a06af9259	1	3	SRT｜R4 整体重构第三版候选与 Neon 独立稿、反向评议
+1228	merged	a2a25b7837103fe19f446981d2324662457001d7	f01f6c7c9526df520be54676768a64892826134c	8bf08dc48d1620c8a6db4a7579dddafae4c7717a	1	5	SRT｜第三版后两轮研究：维度生成、错过与压力再生，附作者回应和 Neon 交叉评议
+1229	merged	517152b31a0d708b11272f528fe5117b957b0468	8bf08dc48d1620c8a6db4a7579dddafae4c7717a	d8c678d95d21ca2e988abff4585ce246dfc1b431	1	2	SRT｜R4 新旧理论审计与重构问题清单（14 项候选判断）
+1230	open	6b7315536be31ab5d29100e6ce4e5d8739b44736	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	3	SRT｜接触生成与辨别失效：第一轮独立构造、单边对照及饱和证明
+1231	open	b1f480dce2ad07b7a7e516a6e71bc0ce010feb08	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	3	SRT｜第二轮独立构造：旧路仍在使用，必经依赖如何解除
+1232	open	f75937c68c0edf69dc258b6c76457ba5740a36c2	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	3	SRT｜第三轮独立研究：乙已能通过，甲为什么还在绕路？
+1233	open	c6130a5fab95654849762e523841682da1d64d18	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	5	research(r4): Gemini independent deep generative study on fixed baseline d8c678d [pending cross-review]
+1234	open	679e275df3e36af87789265b6750a4b45d73f101	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	4	SRT｜第十一轮作者源与四稿交叉复核：阴阳共同维系、上行下行与重选
+1235	open	62da2cdfca9dd96113d221003e3fe156817db96c	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	6	research(r4): Gemini round-2 reverse cross-review, #1233 revisions & BYM-BVG ontological deepening
+1236	open	ea2cced3c6a418f6e2a73984c2426783edbd05da	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	1	research(proposals): archive Gemini independent study on Kiefer (2025) constrained entropy maximization vs SRT
+1237	open	e1ebc8bfa681e55de741d664cad77d431982c277	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	1	SRT｜实践可能性的结构生成、脚手架的自我必要化与生成能力演化
+1238	open	5e21f2b4d8e78456fcc9c881f3fc064c94ca6889	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	4	R4｜D-C 第十二轮作者源、Whole v4 候选与 Gemini 第二轮冻结对照
+1239	open	6a5e3fa1ee5f0027296cb403b9ffb852bd838afc	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	3	R4｜D-C 第十三轮作者源、选择能力与维系、Neon 和新会话交接
+1240	open	7812e18619829b4cd652396589c6f721d03f6098	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	4	research(r4): independent ontology study on #1239 (DC13), choice-generativity unity, pressure-free generation & homologous conflict
+1241	open	e28951ec031fb7840d0972b96261b8f98bfc085a	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	3	R4｜D-C 第十四轮作者源与分析：选择的机会成本、阴阳势差、隐喻与感知
+1242	open	28a638abbd63f35e95e6a9f8d52ee9902d26b8ec	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	6	R4｜D-C 第十五轮作者源与分析：原初感受、关切、智慧与有限性
+1243	open	acae4b45779c8e5cc12cb8572e1af7277103dca7	d8c678d95d21ca2e988abff4585ce246dfc1b431	-	0	2	Post-R4｜研究章程、四阶段执行协议与 Codex 启动提示词
