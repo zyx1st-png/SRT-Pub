@@ -105,3 +105,7 @@ git diff --name-status --no-renames d8c678d95d21ca2e988abff4585ce246dfc1b431 781
 2026-12-22 08:59 UTC，恢复后核对 main、#1243 及原表 85 个 PR，无版本变化。增量为本项目 #1244、#1245 和开放的 [#1246](https://github.com/zyx1st-png/SRT-Pub/pull/1246)，后者 head 为 874e284a51a391bf745396e8d4bd4b4a7e894a6e，分叉于 d8c678d95。核对 8 项路径，通读[研究补丁](https://github.com/zyx1st-png/SRT-Pub/blob/874e284a51a391bf745396e8d4bd4b4a7e894a6e/Neuroscience/patches/SRT_Neuroscience_PST_Foreground_Continuity_v0_1.md#L20-L77)，摘读[材料卡的证据限度](https://github.com/zyx1st-png/SRT-Pub/blob/874e284a51a391bf745396e8d4bd4b4a7e894a6e/Materials/2026/SRC_2026_12_22_Neuroscience_Tsao_Persistent_Symbols.md#L45-L55)。采用区分等待和改意的反向约束，见判别末段。该稿没有新作者裁决，未执行所提实验。本次不使用预印本定量结果，其余索引、登记与待回写条件不作理论证据。
 
 [第三阶段草稿 #1247](https://github.com/zyx1st-png/SRT-Pub/pull/1247) 的研究正文 381c7a8719ed9beaa84c734689c32fb372f09a93 对 [#1245](https://github.com/zyx1st-png/SRT-Pub/pull/1245) 的 cfff73cc22ce2fb86327a26bff918f98da8f4245，10 个文件。相对 main 累计 24 个文件。两种范围的 git diff --check、变更文头检查、告警基线单调性、分卷元数据核对及严格治理预检均通过。重新生成中性输入，核对六份原稿与互评副本的摘要值，重跑本目录五个判别脚本。未补齐早期对话缺失的逐字资料。远端结果以各 PR 当前提交的检查为准。
+
+### 2026-12-22　作者对话首轮
+
+本次 Codex 会话从作者要求逐题讨论、减少引导起，到要求先开 PR 为止。对照 [#1247](https://github.com/zyx1st-png/SRT-Pub/pull/1247) 头 3c6af2c57dab9d692cc63a33e20a0a841c5c76bc 的[六问](Questions.md)。[01–09](AuthorDialogue.md#L25-L145)回应第一题，[10–13](AuthorDialogue.md#L147-L197)涉及整体感受与第三题，[14–19](AuthorDialogue.md#L199-L283)推进第二题。第 20 问没有理论答复。19 条作者理论答复按会话转录，AI 发言保留设例摘要、问句摘录及最后一组原文。作者说明多次采用建议回复，无法逐条确定措辞来源。进度和产品用法问答从略。未将模型例子当成实证，未新增实验或替作者裁决。
