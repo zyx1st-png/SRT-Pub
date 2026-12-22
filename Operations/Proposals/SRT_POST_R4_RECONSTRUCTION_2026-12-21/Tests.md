@@ -16,7 +16,7 @@ tags: [PostR4, Reconstruction, Research]
 
 # 哪一种成功会使我们再也问不出原来的问题？
 
-本页固定判别问题，沿用[竞争稿末三问](Competition.md#L150-L160)。三题均为新构造与旧构造复核。本文先说明证据怎样才会使某个解释落败，计算另存。已知 [#1240 原脚本](https://github.com/zyx1st-png/SRT-Pub/blob/7812e18619829b4cd652396589c6f721d03f6098/Operations/Proposals/SRT_R4_DC13_INDEPENDENT_ONTOLOGY_GEMINI_2026-12-20/scripts/verify_r4_dc13_models.py#L257-L294)的函数、网格数值与第十一拍。新增的个体限制不是原作者的数据。
+本页固定判别问题，沿用[竞争稿末三问](Competition.md#L150-L160)。前两题另造情境，第三题复查已有模型并增设对照。本文先说明证据怎样才会使某个解释落败，计算另存。已知 [#1240 原脚本](https://github.com/zyx1st-png/SRT-Pub/blob/7812e18619829b4cd652396589c6f721d03f6098/Operations/Proposals/SRT_R4_DC13_INDEPENDENT_ONTOLOGY_GEMINI_2026-12-20/scripts/verify_r4_dc13_models.py#L257-L294)的函数、网格数值与第十一拍。新增的个体限制由本轮另设。
 
 ## 第一题　早一点教会，是否晚一点才知道？
 
