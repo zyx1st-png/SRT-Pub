@@ -6,6 +6,10 @@
 
 > **Synthesis-target freeze · 2026-08-16:** references below to `SRT_Neuroscience_Hardening_N1_N13_v0_2.md`, Neural CompactCore, or other future synthesis targets are historical engineering routes, **not current construction authorization**. The 2026-08-11 bounded neuroscience cluster probe is Case A / STOP. Reopen synthesis only if a named reactivation gate in `Operations/SRT_SYNTHESIS_TARGET_FREEZE_2026-08-16.md` fires.
 
+## 持久符号与前景机制比较（2026-12-22）
+
+对象保持与选择位置承接能否分离？[曹颖原文与证据边界](../Materials/2026/SRC_2026_12_22_Neuroscience_Tsao_Persistent_Symbols.md) → [四条件设计及撤回标准](patches/SRT_Neuroscience_PST_Foreground_Continuity_v0_1.md) → [待回写条件](hooks/PST_Foreground_Continuity_Integration_Hook.md)。P3 候选，P4 未执行，HP-B 开放。
+
 ## 0. Core neuroscience sequence
 
 | Range | File | Role |
