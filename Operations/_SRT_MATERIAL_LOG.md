@@ -64,6 +64,7 @@ dependency: [SRT-EXECUTION-PLAN]
 | 2026-09_Part01 | [Material_Log/2026-09_Part01.md](Material_Log/2026-09_Part01.md) | 10 |
 | 2026-10_Part01 | [Material_Log/2026-10_Part01.md](Material_Log/2026-10_Part01.md) | 9 |
 | 2026-11_Part01 | [Material_Log/2026-11_Part01.md](Material_Log/2026-11_Part01.md) | 3 |
+| 2026-12_Part01 | [Material_Log/2026-12_Part01.md](Material_Log/2026-12_Part01.md) | 1 |
 
 ---
 
