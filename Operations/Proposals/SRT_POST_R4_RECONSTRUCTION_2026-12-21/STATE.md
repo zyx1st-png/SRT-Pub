@@ -16,6 +16,24 @@ tags: [PostR4, Reconstruction, Research]
 
 # Post-R4 项目进度
 
+<a id="round3"></a>
+
+## 2026-12-24　作者对话三与综合确认
+
+**当前读到第99问后的综合确认。** 作者认可[整份分析和张力处理建议](AuthorDialogue_75-99_Synthesis.md#confirmation)。第75问已有回答。第99问后作者改请整体梳理，未单独作答，随后认可了[撤回预设和区分三种可能性的处理](AuthorDialogue_75-99_Synthesis.md#water)。
+
+| 对话与读注 | 建议回到的转折 |
+|---|---|
+| [75–86　五百年的共同体与一行求和公式](AuthorDialogue_75-86.md) | [内外视角](AuthorDialogue_75-86.md#q76)、[多个乙](AuthorDialogue_75-86.md#q79)、[多变少](AuthorDialogue_75-86.md#q80)、[两种比对](AuthorDialogue_75-86.md#q82)、[“脱离生成”的限定](AuthorDialogue_75-86.md#q84)、[代理与支撑一体](AuthorDialogue_75-86.md#q86) |
+| [87–99　从两台相机到地下水](AuthorDialogue_87-99.md) | [反事实自我的修正](AuthorDialogue_87-99.md#q88)、[选择压力](AuthorDialogue_87-99.md#q89)、[解散与重建](AuthorDialogue_87-99.md#q91)、[相似背景与收敛](AuthorDialogue_87-99.md#q93)、[“跳出”核词](AuthorDialogue_87-99.md#q96b)、[满足与更多比对](AuthorDialogue_87-99.md#q98) |
+| [综合分析](AuthorDialogue_75-99_Synthesis.md) | [十六项处理结果](AuthorDialogue_75-99_Synthesis.md#sixteen)、[八项问题与获认可的建议](AuthorDialogue_75-99_Synthesis.md#eight)、[整体候选原文](AuthorDialogue_75-99_Synthesis.md#whole) |
+
+**后续研究**　先读确认和八项建议，尤其是相对充分性、摩擦的范围、抑制是否恰当、长远收敛的强度。作者已认可各项的处理方向，包括明确保留的竞争解释。不要把综合中的 A、B、C 改写成作者逐项作答，也不必再要求作者重复确认。若继续逐题挖掘，可从这些建议仍不能区分的情形出发。沿用先辨张力、减少引导、允许纠正题设的方式。此次未提出第100问。
+
+**与原六问的关系**　第一题增加了阳面直接比对与代理，保留四方面能否普遍下推的疑问。第二、三题补充了关切扩展、满足与可行性，尚未推出愉悦必有独立可辨的对齐或所有局部必有新增关切。第四题已区分方向与具体位置的能力，超出具体承载的积累仍开放。第五、六题分别保留共同方向能否保证共解、具体历史是否必然自愈的限度。[原六问](Questions.md)与[整体候选](Whole.md)原稿不变。
+
+## 先前阶段与版本
+
 基线 main d8c678d95d21ca2e988abff4585ce246dfc1b431。授权取开放的 #1243 头 acae4b45779c8e5cc12cb8572e1af7277103dca7。版本、实读范围、独立模型与命令见[证据记录](EVIDENCE_LEDGER.md)。正式 R5-01A、HOLD 与封存不动。
 
 - [#1244](https://github.com/zyx1st-png/SRT-Pub/pull/1244) 对 main 做[十四项审计](Audit.md)，重点是[旧能力与新增关切能否分辨](Concern.md)。
@@ -28,9 +46,9 @@ tags: [PostR4, Reconstruction, Research]
 
 首轮[研究者读注](AuthorDialogue.md#L315-L325)保留原貌。首轮的“未答”是当日截点，第 20 问的答复见下文。
 
-## 2026-12-24　作者对话二
+## 2026-12-24　作者对话二（当时截点）
 
-**从[第 75 问 · 比老人活得更久的秩序](AuthorDialogue_58-75.md#q75)继续。** 先读[第 73–74 问](AuthorDialogue_58-75.md#q73)。上次停在作者要求保存对话，尚未回答五百年的共同体凭什么仍是同一个“一”。先听作者回答，可以纠正题设。接着逐题谈，先列与既有直觉的张力，尽量减少引导，区分作者答复与 AI 猜想。不要重新从旧书、画作是否被欣赏开始。
+第二轮停在[第75问](AuthorDialogue_58-75.md#q75)，[答复已收录于第三轮](AuthorDialogue_75-86.md#q75)。下列读注反映第二轮结束时的判断。当前接续见[第三轮](#round3)。
 
 | 对话 | 可直接回到的转折 |
 |---|---|
