@@ -3,7 +3,7 @@ id: SRT-POST-R4-EVIDENCE-LEDGER-20261221
 type: research_memo
 status: draft
 date: 2026-12-21
-updated: 2026-12-24
+updated: 2026-12-25
 layer: operations
 epistemic_layer: os
 claim_mode: candidate
@@ -123,3 +123,29 @@ git diff --name-status --no-renames d8c678d95d21ca2e988abff4585ce246dfc1b431 781
 [75–86](AuthorDialogue_75-86.md) 有 12 条作者答复。[87–99](AuthorDialogue_87-99.md) 有 12 个已答编号，另有第96问核词后的“跳出”。合计 24 个已回应编号、25 条作者理论发言（含更正）。开场要求、转请综合、整体认可以及入库请求单列，不计入理论答复。第99问完整留题，无单独作者答复。作者引文依会话可见文字转录，保留短答、重字和歧义，调整段落、Markdown 和行尾空白。AI 的设例、分析与问题按轮编录，有压缩。
 
 [综合读注](AuthorDialogue_75-99_Synthesis.md)按原论证重整两条生成路径、十六项张力处理、八项问题及处理倾向，保留末段候选原文。作者对综合分析与处理建议作了整体认可。未将其展开为逐项新答、全部备选同时成立或正式理论修订。本轮对照了[摩擦协调记录](../../../01_Source_Intuition/SRT_CHOICEMAP_PROXY_OBJECT_RESIDUAL_FRICTION_CONTINUATION_2026-07-28.md#L37-L66)、[原初对话第四轮](../../../01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND4_2026-11-30.md#L76-L90)与[第五轮](../../../01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND5_2026-12-02.md#L44-L58)、[新地形](../../../01_Source_Intuition/SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND9_2026-12-12.md#L95-L125)、[原初选择最低语义](../../../Core/SRT_Core_21_Minimal_Axioms.md#L59-L85)和[摩擦定义](../../../_SRT_PSI_F_CANONICAL.md#L23-L46)。现行定义与对话表述的差异见[问题二](AuthorDialogue_75-99_Synthesis.md#t2)。设例不充当实证，未新增实验。此前两轮对话正文、原六问、整体候选和正式理论未改。
+
+<a id="three-halls"></a>
+
+### 2026-12-25　三座活动厅与第三轮张力复核
+
+本次从 [#1248 的 4521852d3](https://github.com/zyx1st-png/SRT-Pub/commit/4521852d39969248d0acdfbe367dbb509c7abdcc) 独立分支，承接 #1247 的 3c6af2c57。项目起始基线与 #1243 的章程、执行协议见本页开头。已读第三轮综合稿、作者整体认可和作者转来的 Gemini 评语，按知情复核记录。评语提供反例线索。计数及[本次判断](ThreeHalls.md#audit)由研究者负责，未另获作者逐项确认。
+
+在 macOS 临时工作目录按仓库相对路径放置脚本及已公布的 `Experiments/r5_01a_stage1_mechanisms/results_calibrated.json`。四个既有脚本和该数据与上述提交逐一比对一致。使用 Python 3.9.6，缓存放在临时工作目录。从仓库根目录可按下列命令复算。
+
+```sh
+set -e
+cd Operations/Proposals/SRT_POST_R4_RECONSTRUCTION_2026-12-21
+python3 -m py_compile three_halls.py
+for file in three_halls.py timing.py authority.py deadline.py interface_bound.py
+do
+    uv run --offline --no-project --python /usr/bin/python3 python "$file"
+done
+```
+
+五个脚本均正常退出。以下数值仅用于核对模型及既有方程。
+
+- [三座活动厅](three_halls.py)有 12 条带标签规则，交换标签后为 6 种实际安排。固定记录最多覆盖 2/3。反馈条件组合中 12 组覆盖 3/3、84 组覆盖 2/3。提前多存一位时两档各 48 组。晚变更时旧档案最多覆盖 1/2，及时否决与实时检测均覆盖 2/2。外部禁用条件下，固定二值编码最多覆盖 8/9，事先知道禁用条件可达 9/9。
+- [既有判别](ThreeHalls.md#prior)中，早教与晚教分别得到 81、625 种可见分布。规划检查 5100 例。份额下限为零时总分第 11 拍转正，无调剂时保证双方达标最早为第 16 拍。
+- 同一 T3d 路径的第 6321 步见证下界大于 0.012112，第 6341 步上界小于 0.011953，限于只调 p 的首次触发。未重跑 R5 实验，未读取封存验证集。
+
+[下一项比较](ThreeHalls.md#next)只给设计。对话正文、第三轮综合、原六问、整体候选、正式定义与项目外状态均未改动。

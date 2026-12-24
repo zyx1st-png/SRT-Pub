@@ -3,7 +3,7 @@ id: SRT-POST-R4-STATE-20261221
 type: research_memo
 status: draft
 date: 2026-12-21
-updated: 2026-12-24
+updated: 2026-12-25
 layer: operations
 epistemic_layer: os
 claim_mode: candidate
@@ -16,11 +16,21 @@ tags: [PostR4, Reconstruction, Research]
 
 # Post-R4 项目进度
 
+<a id="review-halls"></a>
+
+## 2026-12-25　三座活动厅与第三轮张力复核
+
+这是读过 [#1248](https://github.com/zyx1st-png/SRT-Pub/pull/1248) 和作者转来的 Gemini 评语后的知情复核。[十六项复核](ThreeHalls.md#audit)按原表序号区分概念相容、机制解释和可检验的判断。保留原认可范围，本次解释未获新的作者裁决。
+
+[三座活动厅](ThreeHalls.md#model)给出一个能预先检查的条件。同一条记录合并的几种历史，必须还有一个共同可行的行动。第一场排对并固定后，旧记录对第二场最多覆盖三种历史中的两种。及时补问且有权改动能恢复全覆盖。预订不变时，事先多记一位也能做到。[竞争对照](ThreeHalls.md#controls)与[复算记录](EVIDENCE_LEDGER.md#three-halls)限制了从排程结果反推主体性、压力或神性的范围。
+
+**建议接回原六问第五题。** [下一项判别](ThreeHalls.md#next)保持不可逆损失相同，区分有权且主动让出、无权且愿意让出、反对却被取消，再看后续是否付费改变规则。此项尚未执行。第99问仍无单独作者答复，暂不推进正式写回。
+
 <a id="round3"></a>
 
 ## 2026-12-24　作者对话三与综合确认
 
-**当前读到第99问后的综合确认。** 作者认可[整份分析和张力处理建议](AuthorDialogue_75-99_Synthesis.md#confirmation)。第75问已有回答。第99问后作者改请整体梳理，未单独作答，随后认可了[撤回预设和区分三种可能性的处理](AuthorDialogue_75-99_Synthesis.md#water)。
+**本轮对话止于第99问后的综合确认。** 作者认可[整份分析和张力处理建议](AuthorDialogue_75-99_Synthesis.md#confirmation)。第75问已有回答。第99问后作者改请整体梳理，未单独作答，随后认可了[撤回预设和区分三种可能性的处理](AuthorDialogue_75-99_Synthesis.md#water)。
 
 | 对话与读注 | 建议回到的转折 |
 |---|---|
