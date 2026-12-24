@@ -3,7 +3,7 @@ id: SRT-POST-R4-EVIDENCE-LEDGER-20261221
 type: research_memo
 status: draft
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-24
 layer: operations
 epistemic_layer: os
 claim_mode: candidate
@@ -109,3 +109,9 @@ git diff --name-status --no-renames d8c678d95d21ca2e988abff4585ce246dfc1b431 781
 ### 2026-12-22　作者对话首轮
 
 本次 Codex 会话从作者要求逐题讨论、减少引导起，到要求先开 PR 为止。对照 [#1247](https://github.com/zyx1st-png/SRT-Pub/pull/1247) 头 3c6af2c57dab9d692cc63a33e20a0a841c5c76bc 的[六问](Questions.md)。[01–09](AuthorDialogue.md#L25-L145)回应第一题，[10–13](AuthorDialogue.md#L147-L197)涉及整体感受与第三题，[14–19](AuthorDialogue.md#L199-L283)推进第二题。第 20 问没有理论答复。19 条作者理论答复按会话转录，AI 发言保留设例摘要、问句摘录及最后一组原文。作者说明多次采用建议回复，无法逐条确定措辞来源。进度和产品用法问答从略。未将模型例子当成实证，未新增实验或替作者裁决。
+
+### 2026-12-24　作者对话第二轮
+
+接续 [#1248](https://github.com/zyx1st-png/SRT-Pub/pull/1248) 提交 ab01f2f8d46db54b6434d39e9d196197cd2896da 的[末问](AuthorDialogue.md#L285-L313)。来源为作者在本会话从“追续SRT仓库PR 1248。”到“请先写入仓库，尽量保留更多的对话内容，包含你的分析。”之间的研究对话。日期为整理日，不给单条发言推定时间。
+
+[20–38](AuthorDialogue_20-38.md) 收录 21 条作者发言，含第 30 问的“没太懂”与换例、第 38 问撤例与重提。[39–57](AuthorDialogue_39-57.md) 收录 19 条。[58–75](AuthorDialogue_58-75.md) 收录 17 条及未答第 75 问。共 55 个已回应编号、57 条作者发言，含澄清与纠偏。引文块按会话可见文字转录，仅处理排版及行尾空白，保留重字、短答及前后限定，不推断逐字措辞来源。AI 发言按轮整理，问句以摘录为主，设例、分析、质疑与自我修正有压缩。第 75 问保留完整题面。后加的串读与未决分支在 [STATE](STATE.md) 单列。对话中的类比、假设数字及 AI 推演不构成实验结果。未修改首轮原稿、原六问、整体候选或正式理论。
