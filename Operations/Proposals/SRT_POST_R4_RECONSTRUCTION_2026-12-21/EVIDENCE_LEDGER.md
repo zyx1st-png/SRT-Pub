@@ -3,7 +3,7 @@ id: SRT-POST-R4-EVIDENCE-LEDGER-20261221
 type: research_memo
 status: draft
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-24
 layer: operations
 epistemic_layer: os
 claim_mode: candidate
@@ -105,3 +105,21 @@ git diff --name-status --no-renames d8c678d95d21ca2e988abff4585ce246dfc1b431 781
 2026-12-22 08:59 UTC，恢复后核对 main、#1243 及原表 85 个 PR，无版本变化。增量为本项目 #1244、#1245 和开放的 [#1246](https://github.com/zyx1st-png/SRT-Pub/pull/1246)，后者 head 为 874e284a51a391bf745396e8d4bd4b4a7e894a6e，分叉于 d8c678d95。核对 8 项路径，通读[研究补丁](https://github.com/zyx1st-png/SRT-Pub/blob/874e284a51a391bf745396e8d4bd4b4a7e894a6e/Neuroscience/patches/SRT_Neuroscience_PST_Foreground_Continuity_v0_1.md#L20-L77)，摘读[材料卡的证据限度](https://github.com/zyx1st-png/SRT-Pub/blob/874e284a51a391bf745396e8d4bd4b4a7e894a6e/Materials/2026/SRC_2026_12_22_Neuroscience_Tsao_Persistent_Symbols.md#L45-L55)。采用区分等待和改意的反向约束，见判别末段。该稿没有新作者裁决，未执行所提实验。本次不使用预印本定量结果，其余索引、登记与待回写条件不作理论证据。
 
 [第三阶段草稿 #1247](https://github.com/zyx1st-png/SRT-Pub/pull/1247) 的研究正文 381c7a8719ed9beaa84c734689c32fb372f09a93 对 [#1245](https://github.com/zyx1st-png/SRT-Pub/pull/1245) 的 cfff73cc22ce2fb86327a26bff918f98da8f4245，10 个文件。相对 main 累计 24 个文件。两种范围的 git diff --check、变更文头检查、告警基线单调性、分卷元数据核对及严格治理预检均通过。重新生成中性输入，核对六份原稿与互评副本的摘要值，重跑本目录五个判别脚本。未补齐早期对话缺失的逐字资料。远端结果以各 PR 当前提交的检查为准。
+
+### 2026-12-22　作者对话首轮
+
+本次 Codex 会话从作者要求逐题讨论、减少引导起，到要求先开 PR 为止。对照 [#1247](https://github.com/zyx1st-png/SRT-Pub/pull/1247) 头 3c6af2c57dab9d692cc63a33e20a0a841c5c76bc 的[六问](Questions.md)。[01–09](AuthorDialogue.md#L25-L145)回应第一题，[10–13](AuthorDialogue.md#L147-L197)涉及整体感受与第三题，[14–19](AuthorDialogue.md#L199-L283)推进第二题。第 20 问没有理论答复。19 条作者理论答复按会话转录，AI 发言保留设例摘要、问句摘录及最后一组原文。作者说明多次采用建议回复，无法逐条确定措辞来源。进度和产品用法问答从略。未将模型例子当成实证，未新增实验或替作者裁决。
+
+### 2026-12-24　作者对话第二轮
+
+接续 [#1248](https://github.com/zyx1st-png/SRT-Pub/pull/1248) 提交 ab01f2f8d46db54b6434d39e9d196197cd2896da 的[末问](AuthorDialogue.md#L285-L313)。来源为作者在本会话从“追续SRT仓库PR 1248。”到“请先写入仓库，尽量保留更多的对话内容，包含你的分析。”之间的研究对话。日期为整理日，不给单条发言推定时间。
+
+[20–38](AuthorDialogue_20-38.md) 收录 21 条作者发言，含第 30 问的“没太懂”与换例、第 38 问撤例与重提。[39–57](AuthorDialogue_39-57.md) 收录 19 条。[58–75](AuthorDialogue_58-75.md) 收录 17 条及未答第 75 问。共 55 个已回应编号、57 条作者发言，含澄清与纠偏。引文块按会话可见文字转录，仅处理排版及行尾空白，保留重字、短答及前后限定，不推断逐字措辞来源。AI 发言按轮整理，问句以摘录为主，设例、分析、质疑与自我修正有压缩。第 75 问保留完整题面。后加的串读与未决分支在 [STATE](STATE.md) 单列。对话中的类比、假设数字及 AI 推演不构成实验结果。未修改首轮原稿、原六问、整体候选或正式理论。
+
+### 2026-12-24　作者对话第三轮与综合认可
+
+接续 [#1248](https://github.com/zyx1st-png/SRT-Pub/pull/1248) 提交 [9353c42eeac2da539292d92b804a4d03c15e7ffc](https://github.com/zyx1st-png/SRT-Pub/commit/9353c42eeac2da539292d92b804a4d03c15e7ffc)。来源为本次会话，从[作者要求续谈第75问](AuthorDialogue_75-86.md)到[认可整份综合分析并要求入库](AuthorDialogue_75-99_Synthesis.md#confirmation)。日期为整理日。
+
+[75–86](AuthorDialogue_75-86.md) 有 12 条作者答复。[87–99](AuthorDialogue_87-99.md) 有 12 个已答编号，另有第96问核词后的“跳出”。合计 24 个已回应编号、25 条作者理论发言（含更正）。开场要求、转请综合、整体认可以及入库请求单列，不计入理论答复。第99问完整留题，无单独作者答复。作者引文依会话可见文字转录，保留短答、重字和歧义，调整段落、Markdown 和行尾空白。AI 的设例、分析与问题按轮编录，有压缩。
+
+[综合读注](AuthorDialogue_75-99_Synthesis.md)按原论证重整两条生成路径、十六项张力处理、八项问题及处理倾向，保留末段候选原文。作者对综合分析与处理建议作了整体认可。未将其展开为逐项新答、全部备选同时成立或正式理论修订。本轮对照了[摩擦协调记录](../../../01_Source_Intuition/SRT_CHOICEMAP_PROXY_OBJECT_RESIDUAL_FRICTION_CONTINUATION_2026-07-28.md#L37-L66)、[原初对话第四轮](../../../01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND4_2026-11-30.md#L76-L90)与[第五轮](../../../01_Source_Intuition/SRT_AUTHOR_TRACE_DC_PRIMORDIAL_DIALOGUE_ROUND5_2026-12-02.md#L44-L58)、[新地形](../../../01_Source_Intuition/SRT_AUTHOR_TRACE_DC_CHATGPT_ROUND9_2026-12-12.md#L95-L125)、[原初选择最低语义](../../../Core/SRT_Core_21_Minimal_Axioms.md#L59-L85)和[摩擦定义](../../../_SRT_PSI_F_CANONICAL.md#L23-L46)。现行定义与对话表述的差异见[问题二](AuthorDialogue_75-99_Synthesis.md#t2)。设例不充当实证，未新增实验。此前两轮对话正文、原六问、整体候选和正式理论未改。
